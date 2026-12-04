@@ -8,7 +8,7 @@
 | Level | 19 (as of song 03, Dec 2026) |
 | Look | Green hair, tiny, permanently scowling |
 | Pets | Imp (fire, buffs), Voidwalker (tank) |
-| Voice | Low, husky, cold deadpan female rap (the group's "rapper"; song 02) |
+| Delivery | **Aggressive and cold.** Spat-out rap, clipped, contemptuous, menacing; short punchy lines, hyphen flow, no held notes. ALL CAPS for her hate. Tag: `[Verse: aggressive cold rap, spat-out, menacing]` |
 
 ## Personality
 

@@ -52,6 +52,10 @@ Artist descriptors for remixing:
 - **Sueco**: pop punk, emo rap, melodic sing-rap verses, trap hi-hats, palm-muted power chords, shouted hooks, short songs (~2:40), ~150 BPM.
 - **Bring Me the Horizon**: metalcore, electronic rock, industrial synths, drop-tuned guitars, breakdowns, harsh screams vs. clean anthemic chorus, glitch, cinematic, ~128–144 BPM.
 
+## Distinct voices
+
+Default from song 04 on: one female lead, characters told apart by delivery (aggressive / soft / soaring); see `CLAUDE.md` step 3. `distinct-voices.md` covers multi-singer options if ever needed.
+
 ## Vocal clarity (lesson from song 01: voices too distorted)
 
 Part of this is Suno itself (v6 still adds shimmer/crackle on dense mixes), but the prompt can reduce it:

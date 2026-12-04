@@ -8,7 +8,7 @@
 | Level | 19 (as of song 03, Dec 2026) |
 | Look | Brown hair; Skyborne can wear feathers in hair and Zephyr/Wayfinder tattoos |
 | Pet | **Leonty**, a cat. **Male (he/him)** |
-| Voice | Airy, breathy, ethereal high female soprano (song 02) |
+| Delivery | **Soft and focused.** Whispered, intimate, calm, mysterious; long vowels, few words per line, spoken call-outs ("Pull left. Now."). Tag: `[Verse: soft whispered vocals, calm, intimate, mysterious]` |
 | Faction | Alliance assumed (party has a Gnome and a Human), which makes her **High Order**. *Not confirmed by the user yet.* |
 
 ## Personality

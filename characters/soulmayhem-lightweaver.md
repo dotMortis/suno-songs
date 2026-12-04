@@ -7,7 +7,7 @@
 | Gender | Female (she/her) |
 | Level | 19 (as of song 03, Dec 2026) |
 | Look | Red-brown hair |
-| Voice | Powerful, clear female main vocal, belting (song 02) |
+| Delivery | **Confident and soaring.** Triumphant, warm, effortless, almost bored by danger; big held notes, leads the chorus and the key change. Tag: `[Verse: confident soaring vocals, triumphant, warm, effortless]` |
 
 ## Personality
 
