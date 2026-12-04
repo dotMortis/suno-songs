@@ -1,6 +1,6 @@
 # Research: The Deadmines from the Defias POV
 
-Builds on `../01-down-in-the-deadmines/research.md` (bosses, places, lore). Sources: warcraft.wiki.gg, Wowhead Classic / Forever.
+Builds on `../03-heave-ho-vancleef/research.md` (bosses, places, lore). Sources: warcraft.wiki.gg, Wowhead Classic / Forever.
 
 ## Real run (user, Dec 2026)
 

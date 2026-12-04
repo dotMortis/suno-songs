@@ -5,14 +5,14 @@
 | Class | Warlock (damage, demon pets) |
 | Race | Gnome |
 | Gender | Female (she/her) |
-| Level | 19 (as of song 03, Dec 2026) |
+| Level | 19 (as of song 04, Dec 2026) |
 | Look | Green hair, tiny, permanently scowling |
 | Pets | Imp (fire, buffs), Voidwalker (tank) |
 | Delivery | **Aggressive and cold.** Spat-out rap, clipped, contemptuous, menacing; short punchy lines, hyphen flow, no held notes. ALL CAPS for her hate. Tag: `[Verse: aggressive cold rap, spat-out, menacing]` |
 
 ## Personality
 
-A depressed gnome who hates everything that is alive, and she turns that hate into destruction, including through her demons. She doesn't cheer, she doesn't smile. She drains. In song 01 she smiled exactly once: when VanCleef died. Treat that as a running gag: her smile is rare and means something.
+A depressed gnome who hates everything that is alive, and she turns that hate into destruction, including through her demons. She doesn't cheer, she doesn't smile. She drains. In song 03 she smiled exactly once: when VanCleef died. Treat that as a running gag: her smile is rare and means something.
 
 ## Role in the party
 

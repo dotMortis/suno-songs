@@ -1,6 +1,6 @@
 # Research: Leaving the Deadmines + the Forsaken Paladin
 
-Builds on `../01-down-in-the-deadmines/research.md`. Sources: warcraft.wiki.gg, wowhead, wow-pro, BradyGames guide; Forever-specific items from fan sites are marked *(unverified)*.
+Builds on `../03-heave-ho-vancleef/research.md`. Sources: warcraft.wiki.gg, wowhead, wow-pro, BradyGames guide; Forever-specific items from fan sites are marked *(unverified)*.
 
 ## Real run (user, Dec 2026)
 

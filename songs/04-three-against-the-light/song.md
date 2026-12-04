@@ -1,6 +1,6 @@
 # Three Against the Light
 
-Song 03, Dec 2026. Content: leaving the Deadmines (classic): Cookie, the secret exit, and an ambush by a Horde Undead Paladin in the Dagger Hills. Party: Peggy, Sora, Soulmayhem, all level 19. The druid tank and rogue are already gone. Alt title: *Out of the Deadmines*.
+Song 04, Dec 2026. Content: leaving the Deadmines (classic): Cookie, the secret exit, and an ambush by a Horde Undead Paladin in the Dagger Hills. Party: Peggy, Sora, Soulmayhem, all level 19. The druid tank and rogue are already gone. Alt title: *Out of the Deadmines*.
 
 ## The run
 

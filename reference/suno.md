@@ -29,7 +29,7 @@ Text beyond a limit is cut off with no warning.
 | Option | What it does | Recommended |
 |---|---|---|
 | Exclude Styles | sounds to avoid | per song |
-| Vocal Gender | lead singer gender | match the song's lead (song 01: Female) |
+| Vocal Gender | lead singer gender | match the song's lead (song 03: Female) |
 | Duration | Auto / Custom | Auto |
 | Max Mode | more compute, more consistency across the song, **costs 2× credits** | Off while testing, **On for the final take**; helps genre-switching songs |
 | Weirdness | creative risk | 40–50% for fusions; lower (~35%) if messy |
@@ -39,7 +39,7 @@ Text beyond a limit is cut off with no warning.
 
 Change one slider at a time between generations.
 
-## Proven style blend (song 01)
+## Proven style blend (song 03)
 
 Santiano (shanty folk rock) + Sueco (pop-punk / emo rap) + Bring Me the Horizon (metalcore / electronic):
 
@@ -56,7 +56,7 @@ Artist descriptors for remixing:
 
 Default from song 04 on: one female lead, characters told apart by delivery (aggressive / soft / soaring); see `CLAUDE.md` step 3. `distinct-voices.md` covers multi-singer options if ever needed.
 
-## Vocal clarity (lesson from song 01: voices too distorted)
+## Vocal clarity (lesson from song 03: voices too distorted)
 
 Part of this is Suno itself (v6 still adds shimmer/crackle on dense mixes), but the prompt can reduce it:
 - Never put "distorted", "gravelly", "raspy" or "lo-fi" next to the vocal description. Write "distorted guitars" only if you really need them; "heavy guitars" is safer.
