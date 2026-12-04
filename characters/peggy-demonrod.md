@@ -1,0 +1,33 @@
+# Peggy Demonrod
+
+| | |
+|---|---|
+| Class | Warlock (damage, demon pets) |
+| Race | Gnome |
+| Gender | Female (she/her) |
+| Level | 19 (as of song 03, Dec 2026) |
+| Look | Green hair, tiny, permanently scowling |
+| Pets | Imp (fire, buffs), Voidwalker (tank) |
+| Voice | Low, husky, cold deadpan female rap (the group's "rapper"; song 02) |
+
+## Personality
+
+A depressed gnome who hates everything that is alive, and she turns that hate into destruction, including through her demons. She doesn't cheer, she doesn't smile. She drains. In song 01 she smiled exactly once: when VanCleef died. Treat that as a running gag: her smile is rare and means something.
+
+## Role in the party
+
+- Main damage dealer.
+- The party has **no tank**: her **Voidwalker** takes the hits. That's a great recurring story point.
+- Her Imp sets things on fire from her shoulder.
+
+## Abilities to use in lyrics (classic, level ~18)
+
+Shadow Bolt, Corruption, Curse of Agony, Immolate, Drain Life, Drain Soul (soul shards), Life Tap (pays health for mana), Fear, Searing Pain, Health Funnel (heals the Voidwalker), Summon Imp / Voidwalker.
+Unlocks later, for future songs: Succubus (20), Rain of Fire (20), Felhunter (30), mount (40), Infernal / Doomguard (higher).
+
+## Lyric hooks
+
+- "hates every heartbeat she can touch"
+- "every life is a debt she'll collect"
+- small body, enormous hatred
+- the Voidwalker as her only friend (who she still doesn't like)

@@ -1,0 +1,31 @@
+# Soulmayhem Lightweaver
+
+| | |
+|---|---|
+| Class | Paladin (healer) |
+| Race | Human |
+| Gender | Female (she/her) |
+| Level | 19 (as of song 03, Dec 2026) |
+| Look | Red-brown hair |
+| Voice | Powerful, clear female main vocal, belting (song 02) |
+
+## Personality
+
+The almighty paladin. She heals **before** the damage comes in and **never goes out of mana**, so she just spams heals like it's nothing. Calm, untouchable, almost bored by danger. The reason nobody in the party ever dies.
+
+## Role in the party
+
+- Healer, and the reason a tankless party survives.
+- Story beat: the boss's big hit lands, and the heal was already there.
+
+## Abilities to use in lyrics (classic, level ~18)
+
+Holy Light, Lay on Hands (full heal, long cooldown), Divine Protection, Blessing of Might / Wisdom, Blessing of Protection, Hammer of Justice (stun), Seal of Righteousness / Crusader, Judgement, Devotion Aura, Purify, Redemption (resurrect).
+Later unlocks: Flash of Light (20), Consecration (20), Divine Shield (34), Blessing of Kings, charger mount (60).
+
+## Lyric hooks
+
+- "heals before the blow"
+- "Holy Light already landing while the blade is in the air"
+- bottomless mana, "spams it like she doesn't care"
+- "a light that never dies" (used in the song 01 chorus, can become her signature)
