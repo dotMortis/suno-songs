@@ -5,36 +5,25 @@ Songs generated with Suno about our three-player party in **World of Warcraft: F
 ## Layout
 
 - `STORY.md`: the adventure in chronological order: finished songs (with Suno links) and planned chapters. Check it before a new song (where are we in the story?) and update it after a song is accepted.
+- `.claude/skills/`: `story-point` (plan a new chapter), `lore-research`, `genre-research`.
 - `characters/`: one file per party member: who they are, current level, abilities, lyric hooks. **Read all three before writing any lyrics.**
 - `reference/suno.md`: Suno format, tags, field limits, More Options settings. Read before writing the paste-ready output.
 - `reference/wow-forever.md`: facts about the realm and the Skyborne race.
-- `songs/NN-slug/`: one folder per song: `song.md` (paste-ready), `research.md` (lore facts used), `feedback.md` (what the user said after listening).
+- `songs/NN-slug/`: one folder per song: `song.md` (paste-ready), `research.md` (lore facts), `sound.md` (genre options, if researched), `feedback.md` (what the user said after listening).
 
 ## Workflow for a new song
 
-### 1. Intake: ask the user
+### 1. Intake: the chapter
 
-Ask everything below in one go (AskUserQuestion or a single message). Skip anything already answered.
+Find the chapter in `STORY.md`. If it isn't there yet, run the `story-point` skill first: it asks the user everything and plans the chapter. If it is there, ask the user only about its *Open* points and the sound choice (if still open), in the same icon-list format the skill uses.
 
-1. **Content**: which dungeon/raid/zone/event? Classic or revamped version?
-2. **Party**: same three characters? Current **levels** (update `characters/*.md`)? Any new gear, pets, spells, titles, funny moments from the actual run?
-3. **Real run moments**: did something memorable happen (wipe, clutch heal, ninja loot, pet died)? Real moments make the best lines.
-4. **Sound**: same style blend as last time, or a new one? Which artists/songs as reference? (Artist names are translated into descriptors; Suno ignores names.)
-5. **Lead vocal**: female / male / duet? Screams yes/no?
-6. **Mood**: epic, funny, dark, drinking song?
-7. **Language**: English, German, or mixed?
-8. **Spotlight**: anyone who should get the spotlight this time?
+Done when: content, levels, story beats, sound and language are all known.
 
-Done when: content, levels, style, vocals and language are all known.
+### 2. Research
 
-### 2. Research: send agents first
+Check the chapter folder. If `research.md` is missing, run the `lore-research` skill. If the sound is new and `sound.md` is missing, run the `genre-research` skill. Run them as parallel background agents *before* writing (the user wants this).
 
-Launch research agents in parallel *before* writing (the user wants this):
-- **Lore agent**: bosses in order, mechanics, exact yells/quotes, notable drops, trash mobs, locations, backstory, sensory details. Sources: warcraft.wiki.gg, wowhead.
-- **Forever agent** (only if relevant): anything Forever changed about that content (new bosses, level ranges, new races/classes).
-- **Music agent** (only if the style is new): per-artist tempo, instruments, vocal delivery, converted into Suno tags.
-
-Save findings to `songs/NN-slug/research.md`. Done when: every boss has at least one mechanic + one quote or vivid detail.
+Done when: every boss has at least one mechanic + one quote or vivid detail.
 
 ### 3. Write
 

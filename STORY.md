@@ -43,4 +43,4 @@ The druid and the rogue are gone; only the three are left. Cookie on the Juggern
 
 ## Planned chapters
 
-None yet. Next chapters go here with a working title, content, expected level and story idea, and then move into the table above once their song is done.
+None yet. Add one with `/story-point`; a planned chapter gets status `📝 planned` in the table and becomes `✅ done` once its song is accepted.
