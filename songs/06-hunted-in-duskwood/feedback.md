@@ -23,4 +23,10 @@ Settings: v6, Weirdness 30%, Style Influence 82%, Variety 0, Vocal Gender unset,
 
 - The final version has a short vocal pitch warble at **2:17.4–2:18.3** on "two alone" (chorus 2). The backing track is not affected.
 - Tried Replace Section through the MCP (reference audio + description, span 2:11.5–2:24.3, lyrics unchanged). Two versions: `df5b370a-c7d3-4b09-9ca0-6bb082f891d3` and `7f7fc068-221f-45cb-b18b-1f9a1b343137`. The user: **even worse**. Suno's listener rated `7f7fc068` clean, so its "no glitch" calls are not reliable.
-- Outcome: the user gave up on the fix; `9d661305` stays final, glitch included.
+- Outcome of this attempt: no fix; see "Glitch fixed" below.
+
+## Glitch fixed: new final (Dec 2026)
+
+- The user fixed the warble with a **Cover** of `9d661305` (same lyrics and Styles): v6, **Audio Influence 85%**, Style Influence 82%, Weirdness 30%, Variety 0, **Max Mode on**.
+- **New final:** `21c6a7cf-d421-4d0e-8736-b64fac531ce5` (https://suno.com/song/21c6a7cf-d421-4d0e-8736-b64fac531ce5, share link https://suno.com/s/1xg8b2K6VAeNS60Z), 3:27. It replaces `9d661305`.
+- Lesson: when Replace Section can't fix a short vocal glitch, a high-Audio-Influence Cover of the whole take can. It keeps the song and re-sings the vocal cleanly.

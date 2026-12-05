@@ -13,7 +13,7 @@ Folder numbers under `songs/` match this story order.
 | 3 | Deadmines, part 1: the way in | [The Brotherhood Laughed (DM Part 1)](https://suno.com/song/c12c4e7c-0b0f-46b6-8f66-833dca071376) | 18 | ✅ done | `songs/03-the-brotherhood-laughed/` |
 | 4 | Deadmines, part 2: the bosses | [Heave Ho, VanCleef (DM Part 2)](https://suno.com/song/64fb8043-1997-4810-9bd1-49c8798da2df) | 18 | ✅ done | `songs/04-heave-ho-vancleef/` |
 | 5 | Deadmines, part 3: the way out | [Three Against the Light (DM Part 3)](https://suno.com/song/4b83ba00-0d62-4a9d-8d50-333ea546180c) | 19 | ✅ done | `songs/05-three-against-the-light/` |
-| 6 | Hunted in Duskwood | [Hunted Down the Raven Road](https://suno.com/song/9d661305-8b64-4509-a536-764914046441) | 19 → 20 | ✅ done | `songs/06-hunted-in-duskwood/` |
+| 6 | Hunted in Duskwood | [Hunted Down the Raven Road](https://suno.com/song/21c6a7cf-d421-4d0e-8736-b64fac531ce5) | 19 → 20 | ✅ done | `songs/06-hunted-in-duskwood/` |
 
 ---
 

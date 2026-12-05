@@ -110,6 +110,7 @@ Change one slider at a time, and keep sliders identical across songs in the seri
 2. Change **one variable** per round and note what changed.
 3. Keep the best take and fix weak parts with **Replace Section** (2–5 tries per section; pick a span with a musical handoff, not a single syllable; the minimum span is **10 seconds**, so for a short glitch, extend it to whole lyric lines on either side). A single mis-sung word: v6's plain-language lyric edit (results are mixed; fall back to Replace Section).
    - *Lesson (song 06):* a short vocal warble could not be fixed this way: replacing the 10+ s section through the MCP made it worse. Suno's listener (audio-listen) also called a bad take clean, so only trust the user's ears for glitch checks.
+   - *What did fix it (song 05):* a **Cover** of the whole take with the same lyrics and Styles, **Audio Influence 85%** and Max Mode on, other sliders unchanged. It kept the song and re-sang the vocal without the warble. Try this when Replace Section fails.
 4. Clear but slightly crunchy vocals: **Remaster → Subtle**.
 5. Download once at the end, as **WAV** (Pro/Premier).
 
