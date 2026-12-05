@@ -8,7 +8,7 @@ Folder numbers under `songs/` match this story order.
 
 | # | Chapter | Song | Level | Status | Folder |
 |---|---|---|---|---|---|
-| 1 | The adventure begins | [Back At It Again](https://suno.com/song/5c2e5a26-eee8-4762-8f1a-2f688c6e8241) | – | ✅ done | `songs/01-back-at-it-again/` |
+| 1 | The adventure begins | [Back At It Again (Intro)](https://suno.com/song/5c2e5a26-eee8-4762-8f1a-2f688c6e8241) | – | ✅ done | `songs/01-back-at-it-again/` |
 | 2 | The Forever Journey | [One More Fire (The Forever Journey)](https://suno.com/song/91d5a308-bc07-40e4-b864-13759e5f71c1) | 1 → 18 | ✅ done | `songs/02-the-forever-journey/` |
 | 3 | Deadmines, part 1: the way in | [The Brotherhood Laughed (DM Part 1)](https://suno.com/song/c12c4e7c-0b0f-46b6-8f66-833dca071376) | 18 | ✅ done | `songs/03-the-brotherhood-laughed/` |
 | 4 | Deadmines, part 2: the bosses | [Heave Ho, VanCleef (DM Part 2)](https://suno.com/song/64fb8043-1997-4810-9bd1-49c8798da2df) | 18 | ✅ done | `songs/04-heave-ho-vancleef/` |
@@ -19,7 +19,7 @@ Folder numbers under `songs/` match this story order.
 
 ## 1. The adventure begins
 
-**Song:** Back At It Again · hard techno, 150 BPM, dark female vocals · 4:28
+**Song:** Back At It Again (Intro) · hard techno, 150 BPM, dark female vocals · 4:28
 
 The party is back in Azeroth: World of Warcraft: Forever has launched and the three of them start out together. It was made outside this repo, so only the Suno style is stored here; lyrics and story notes are still missing.
 

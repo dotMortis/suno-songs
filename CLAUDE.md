@@ -4,7 +4,7 @@ Songs generated with Suno about our three-player party in **World of Warcraft: F
 
 ## Layout
 
-- `STORY.md`: the adventure in chronological order: finished songs (with Suno links) and planned chapters. Check it before a new song (where are we in the story?) and update it after a song is accepted.
+- `STORY.md`: the adventure in chronological order: finished songs (with Suno links) and planned chapters. All finished songs go in the [WoW Forever playlist](https://suno.com/playlist/6b1c862e-dcaa-419c-9d35-88475afb1157). Check it before a new song (where are we in the story?) and update it after a song is accepted.
 - `.claude/skills/`: `story-point` (plan a new chapter), `lore-research`, `genre-research`, `write-song` (lyrics, Styles, settings), `cover-art` (the song's cover image).
 - `characters/`: one file per party member: who they are, current level, look, armory link, abilities, lyric hooks. **Read all three before writing any lyrics.**
 - `reference/suno.md`: Suno rules: field limits, Styles, lyric marks, line lengths, settings, generating and fixing. Sources in `reference/research/`.

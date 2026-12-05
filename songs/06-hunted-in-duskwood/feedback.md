@@ -15,7 +15,7 @@ Settings: v6, Weirdness 30%, Style Influence 82%, Variety 0, Vocal Gender unset,
 
 ## Final
 
-- **Accepted: "this is it, it's lit."** Final version: Edit 2, `9d661305-8b64-4509-a536-764914046441` (https://suno.com/song/9d661305-8b64-4509-a536-764914046441, share link https://suno.com/s/FA3HksI7WdDEImnW), in the Forever playlist.
+- **Accepted: "this is it, it's lit."** Final version: Edit 2, `9d661305-8b64-4509-a536-764914046441` (https://suno.com/song/9d661305-8b64-4509-a536-764914046441, share link https://suno.com/s/FA3HksI7WdDEImnW). Later replaced by the glitch-free Cover `21c6a7cf` (see "Glitch fixed" below); that one is in the Forever playlist.
 - What worked: horror synthwave at 116 BPM, Styles written as sentences, one female lead with rap / whisper deliveries, whisper verses of 2–6 word lines with `music box only`, a male villain bridge with Vocal Gender unset, and the soaring delivery saved for the final chorus. v6 at Weirdness 30%, Style Influence 82%, Variety 0.
 - Fixing one lyric line through the Suno MCP (reference audio + a plain-language description) worked well: it kept the take and only re-sang the changed line.
 
