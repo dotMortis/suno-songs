@@ -6,7 +6,8 @@
 | Race | Skyborne (spelled with an **e**; self-name *shen'dorei*, "hidden people") |
 | Gender | Female (she/her) |
 | Level | 19 (as of song 05, Dec 2026) |
-| Look | Brown hair; Skyborne can wear feathers in hair and Zephyr/Wayfinder tattoos |
+| Look | Copper-red short hair, long ears, glowing yellow eyes, pale skin with face markings; brown leather top, olive leggings, dark red boots; bow and dagger (armory, Dec 2026). Skyborne can wear feathers in hair and Zephyr/Wayfinder tattoos |
+| Armory | https://worldofwarcraft.blizzard.com/en-us/forever/eu/armory/character/sora-mortis |
 | Pet | **Leonty**, a cat. **Male (he/him)** |
 | Delivery | **Soft and focused.** Whispered, intimate, calm, mysterious; long vowels, few words per line, spoken call-outs ("Pull left. Now."). Tag: `[Verse: soft whispered vocals, calm, intimate, mysterious]` |
 | Faction | Alliance assumed (party has a Gnome and a Human), which makes her **High Order**. *Not confirmed by the user yet.* |

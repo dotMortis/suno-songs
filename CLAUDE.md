@@ -5,11 +5,11 @@ Songs generated with Suno about our three-player party in **World of Warcraft: F
 ## Layout
 
 - `STORY.md`: the adventure in chronological order: finished songs (with Suno links) and planned chapters. Check it before a new song (where are we in the story?) and update it after a song is accepted.
-- `.claude/skills/`: `story-point` (plan a new chapter), `lore-research`, `genre-research`, `write-song` (lyrics, Styles, settings).
-- `characters/`: one file per party member: who they are, current level, abilities, lyric hooks. **Read all three before writing any lyrics.**
+- `.claude/skills/`: `story-point` (plan a new chapter), `lore-research`, `genre-research`, `write-song` (lyrics, Styles, settings), `cover-art` (the song's cover image).
+- `characters/`: one file per party member: who they are, current level, look, armory link, abilities, lyric hooks. **Read all three before writing any lyrics.**
 - `reference/suno.md`: Suno rules: field limits, Styles, lyric marks, line lengths, settings, generating and fixing. Sources in `reference/research/`.
 - `reference/wow-forever.md`: facts about the realm and the Skyborne race.
-- `songs/NN-slug/`: one folder per song: `song.md` (paste-ready), `research.md` (lore facts), `sound.md` (genre options, if researched), `feedback.md` (what the user said after listening).
+- `songs/NN-slug/`: one folder per song: `song.md` (paste-ready), `research.md` (lore facts), `sound.md` (genre options, if researched), `feedback.md` (what the user said after listening), `cover.svg` + `cover.png` (the cover).
 
 ## Workflow for a new song
 
@@ -34,3 +34,5 @@ Done when: `songs/NN-slug/song.md` exists and the user has the paste-ready text.
 ### 4. After listening
 
 Record the user's feedback in `songs/NN-slug/feedback.md`. Fold lasting lessons into the `write-song` skill, `reference/suno.md` or the character files so the next song benefits.
+
+Once the song is accepted, run the `cover-art` skill for its cover.

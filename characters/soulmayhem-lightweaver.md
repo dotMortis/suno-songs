@@ -6,7 +6,8 @@
 | Race | Human |
 | Gender | Female (she/her) |
 | Level | 19 (as of song 05, Dec 2026) |
-| Look | Red-brown hair |
+| Look | Long red-brown hair; tan top with blue trim and sleeves, red belt, dark chain leggings, silver boots; one-handed mace (armory, Dec 2026) |
+| Armory | https://worldofwarcraft.blizzard.com/en-us/forever/eu/armory/character/soulmayhem-lightweaver |
 | Delivery | **Confident and soaring.** Triumphant, warm, effortless, almost bored by danger; big held notes, leads the chorus and the key change. Tag: `[Verse: confident soaring vocals, triumphant, warm, effortless]` |
 
 ## Personality

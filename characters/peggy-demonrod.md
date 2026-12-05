@@ -6,7 +6,8 @@
 | Race | Gnome |
 | Gender | Female (she/her) |
 | Level | 19 (as of song 05, Dec 2026) |
-| Look | Green hair, tiny, permanently scowling |
+| Look | Tiny, permanently scowling; green twin pigtails with blue ties, green eyes, freckles; red flared-sleeve crop top, olive trousers, blue cape; glowing red wand (armory, Dec 2026) |
+| Armory | https://worldofwarcraft.blizzard.com/en-us/forever/eu/armory/character/peggy-demonrod |
 | Pets | Imp (fire, buffs), Voidwalker (tank) |
 | Delivery | **Aggressive and cold.** Spat-out rap, clipped, contemptuous, menacing; short punchy lines, hyphen flow, no held notes. ALL CAPS for her hate. Tag: `[Verse: aggressive cold rap, spat-out, menacing]` |
 
