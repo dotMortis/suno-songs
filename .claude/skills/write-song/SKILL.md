@@ -24,16 +24,16 @@ Done when: you know the cast (who is present, who is absent, which villain sings
 
 First write the **run story**: one bullet per beat or boss, in order, each with a real mechanic or yell from `research.md`.
 
-Then build the **section map**, a table with one row per section: section, who leads, delivery, arrangement, beat. Rules:
+Then build the **section map**, a table with one row per section: section, who leads, delivery, arrangement, beat, planned words. Rules:
 
 - **One lead voice, three deliveries.** The whole party is one female lead; characters differ by delivery, not pitch. Each character's delivery tag is in her file. A section has one delivery; switch only at section breaks, with a `[Break]` or instrumental bar before a big switch.
 - **The arrangement follows the delivery**: sparse and hard under Peggy, quiet and bare under Sora, full band under Soulmayhem.
-- **Equal spotlight.** Every *present* character gets her own verse, one decisive moment where her ability wins the fight, and a line in the chorus. An absent character appears only as the chapter's spotlight note says, and only as she is now: no line may promise or hint at her return unless the user confirmed it.
+- **Equal spotlight, measured in airtime.** Airtime is a character's **word count**, never her line count: a rap line carries ~10 words, a whisper line ~3, so equal lines can hide a 2:1 split. Every *present* character gets her own verse, one decisive moment where her ability wins the fight, a line in the chorus, and at least two-thirds of the leader's airtime. A whisper character earns her words through more or longer sections, keeping her lines short. An absent character appears only as the chapter's spotlight note says, and only as she is now: no line may promise or hint at her return unless the user confirmed it.
 - **Every verse adds a new fact or consequence**, usually one boss or beat per verse. A verse that retells the last one sounds like it.
 - **Length budget:** under ~3:30, so about 2–4 short verses, one 4-line chorus repeated word for word, one bridge or breakdown. If the beats don't fit, merge beats into one verse, or plan part one plus an Extend (`reference/suno.md`, "Song length"), and say so.
 - A singing villain gets one short section with a male voice described by mood ("deep, slow, menacing"), and Vocal Gender stays unset.
 
-Done when: every row has a lead, a delivery and an arrangement cue; every present character has a verse, a decisive moment and a chorus line; the map fits the length budget.
+Done when: every row has a lead, a delivery, an arrangement cue and planned words; every present character has a verse, a decisive moment, a chorus line and at least two-thirds of the leader's planned airtime; the map fits the length budget.
 
 ## 3. Write the lyrics
 
@@ -53,7 +53,7 @@ Done when: every section of the map is written.
 
 Run every check and fix before showing anything:
 
-1. **Balance:** for each present character, point to her verse, her decisive line and her chorus line. Compare **word counts** (airtime), not line counts: a rap line has ~10 words, a whisper line ~3, so even line counts can hide a 2:1 split. No character has under two-thirds of the leader's words; give a whisper character more or longer sections instead of longer lines. Also check who *tells* each character's story: her own beats belong in her own sections, not in another character's verse.
+1. **Balance:** for each present character, point to her verse, her decisive line and her chorus line, and count her actual words per section (`wc -w`). Each one holds at least two-thirds of the leader's airtime (step 2); if not, rework the map, not just the lines. Also check who *tells* each character's story: her own beats belong in her own sections, not in another character's verse.
 2. **Length:** measure the lyrics block (`wc -m`): 1,800–2,200 chars is the target, 3,000 the hard stop.
 3. **Lines:** read each section aloud in its delivery. Lines in the same position stay within ±2 syllables; whisper lines are short; chorus lines end on open vowels.
 4. **Headers:** each one has a delivery and an arrangement cue, 2–4 short cues, nothing that could be sung. Words like "distorted", "gravelly", "raspy", "lo-fi" stay away from vocal cues.
@@ -81,6 +81,6 @@ Done when: Styles is under 450 characters, Exclude has at most 5 items, and ever
 
 Write `songs/NN-slug/song.md` in the format of `songs/05-three-against-the-light/song.md`: title, the run story, lyrics in a code block, Styles, Exclude Styles, More Options. Add a short **Generation plan**: model v6 with **Max Mode on from the first generation** (the user's standing choice: most songs land in one shot), then Replace Section for weak parts, Remaster → Subtle if vocals are crunchy, or a Max Mode Cover at Audio Influence 85% of a good take that needs polish. When generating through the Suno MCP, pass `max_mode: true` on the first call; this standing instruction counts as the user asking for Max Mode.
 
-Show the same content in chat, followed by the balance check from step 4 in one line per character.
+Show the same content in chat, followed by the balance check from step 4 in one line per character, with her word count.
 
 Done when: `song.md` exists and the user has the paste-ready text. After the user listens, step 4 of `CLAUDE.md` (feedback) takes over.
