@@ -7,7 +7,7 @@ Sources: [warcraft.wiki.gg: Hall of Thanes](https://warcraft.wiki.gg/wiki/Hall_o
 ## Real run (user)
 
 - Peggy and Sora as a duo, 1 → 19. Lots of chill time and campfires.
-- Sora started alone on Zephras Isle (Skywall), where she tamed her cat **Leonty**, a Prideclaw.
+- **Correction (user, Dec 2026):** Sora did *not* start alone on the isle. She left Zephras Isle at level 1 and walked to Coldridge; the duo levelled 1 → 10 in Dun Morogh, then went back together (ships north, on foot to Dalaran, dying a few times to high-level bears and wolves, the airship up), did the hunter pet quest together and tamed **Leonty**, a Prideclaw, then returned to Dun Morogh. The Zephras Isle section below is area lore, not her route.
 - Dun Morogh: Coldridge, Kharanos, and **far too many wendigos**.
 - Loch Modan (Thelsamar), then the **Hall of Thanes**, then the Westfall Deadmines prequests, where they hit **19**.
 - Professions: Peggy **Mining + Engineering**, but never used a single bomb or stick of dynamite; she just sat on her mats and never saw the point. Sora **Skinning + Leatherworking**: leather armour and armour patches/kits for the party.

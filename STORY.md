@@ -25,11 +25,12 @@ The party is back in Azeroth: World of Warcraft: Forever has launched and the th
 
 ## 2. The Forever Journey *(planned)*
 
-**Content:** Zephras Isle → Dun Morogh → Loch Modan → the Hall of Thanes (new Forever dungeon under Ironforge; the user confirmed Ironforge) → Westfall Deadmines prequests · **Level:** Peggy 1 → 18, Sora 1 → 18 (Soulmayhem levels on her own) · **Folder:** `songs/02-the-forever-journey/` · **Mood:** warm, laid-back, cozy adventure → one ominous turn at the end: "that's where the real fun began" · **POV:** the party (Peggy and Sora) · **Language:** English
+**Content:** Dun Morogh (1–10) → back to Zephras Isle for Leonty → Dun Morogh → Loch Modan → the Hall of Thanes (new Forever dungeon under Ironforge; the user confirmed Ironforge) → Westfall Deadmines prequests · **Level:** Peggy 1 → 18, Sora 1 → 18 (Soulmayhem levels on her own) · **Folder:** `songs/02-the-forever-journey/` · **Mood:** warm, laid-back, cozy adventure → one ominous turn at the end: "that's where the real fun began" · **POV:** the party (Peggy and Sora) · **Language:** English
 
 **Story**
-- Two starts: Sora on Zephras Isle, where she skins Prideclaws in the Shen'dar Highlands and then tames one at 10: Leonty, blue and white. Skyship to Dalaran, portal down. Peggy wakes in the snow of Coldridge, a tiny scowling gnome with an Imp.
-- Dun Morogh together: Kharanos, snow, and far too many wendigos in the Grizzled Den (manes, Frosthowl, "Secure the Mountain"). Peggy's Voidwalker arrives at 10 and becomes the duo's tank.
+- One start: Peggy wakes in the snow of Coldridge, a tiny scowling gnome with an Imp. Sora leaves her island at level 1 and walks all the way to the gnome starting area (yes, really).
+- Dun Morogh together, 1 → 10: Kharanos, snow, and far too many wendigos in the Grizzled Den (manes, Frosthowl, "Secure the Mountain"). Peggy's Voidwalker arrives at 10 and becomes the duo's tank.
+- The trip for Leonty, at 10: ships north, then on foot to Dalaran, where high-level bears and wolves kill them a few times. The airship to Zephras Isle, the hunter pet quest (Taming the Beast) done together, and Sora tames Leonty, a blue-and-white Prideclaw. Then back down to Dun Morogh.
 - The boar ribs (Beer Basted Boar Ribs, Kharanos): same kills, separate loot. Peggy ends up with 20 ribs for a quest that needs 5, while Sora is still stuck on 3/5. The running gag of the chapter.
 - Professions: Peggy mines and takes Engineering, then just sits on her mats; she never sees the point. Sora skins and does Leatherworking: leather armour and armour patches for both of them.
 - Campfires every night: Sora's Leatherworking camp tent (rested XP) and Skinning camp chair. Forever's camping, quiet and warm.
