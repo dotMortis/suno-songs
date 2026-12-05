@@ -18,3 +18,9 @@ Settings: v6, Weirdness 30%, Style Influence 82%, Variety 0, Vocal Gender unset,
 - **Accepted: "this is it, it's lit."** Final version: Edit 2, `9d661305-8b64-4509-a536-764914046441` (https://suno.com/song/9d661305-8b64-4509-a536-764914046441, share link https://suno.com/s/FA3HksI7WdDEImnW), in the Forever playlist.
 - What worked: horror synthwave at 116 BPM, Styles written as sentences, one female lead with rap / whisper deliveries, whisper verses of 2–6 word lines with `music box only`, a male villain bridge with Vocal Gender unset, and the soaring delivery saved for the final chorus. v6 at Weirdness 30%, Style Influence 82%, Variety 0.
 - Fixing one lyric line through the Suno MCP (reference audio + a plain-language description) worked well: it kept the take and only re-sang the changed line.
+
+## Glitch fix attempt (Dec 2026)
+
+- The final version has a short vocal pitch warble at **2:17.4–2:18.3** on "two alone" (chorus 2). The backing track is not affected.
+- Tried Replace Section through the MCP (reference audio + description, span 2:11.5–2:24.3, lyrics unchanged). Two versions: `df5b370a-c7d3-4b09-9ca0-6bb082f891d3` and `7f7fc068-221f-45cb-b18b-1f9a1b343137`. The user: **even worse**. Suno's listener rated `7f7fc068` clean, so its "no glitch" calls are not reliable.
+- Outcome: the user gave up on the fix; `9d661305` stays final, glitch included.
