@@ -5,7 +5,7 @@
 | Class | Warlock (damage, demon pets) |
 | Race | Gnome |
 | Gender | Female (she/her) |
-| Level | 19 (as of song 05, Dec 2026) |
+| Level | 20 (as of song 07, Dec 2026) |
 | Look | Tiny, permanently scowling; green twin pigtails with blue ties, green eyes, freckles; red flared-sleeve crop top, olive trousers, blue cape; glowing red wand (armory, Dec 2026) |
 | Armory | https://worldofwarcraft.blizzard.com/en-us/forever/eu/armory/character/peggy-demonrod |
 | Pets | Imp (fire, buffs), Voidwalker (tank) |
@@ -13,7 +13,7 @@
 
 ## Personality
 
-A depressed gnome who hates everything that is alive, and she turns that hate into destruction, including through her demons. She doesn't cheer, she doesn't smile. She drains. In song 04 she smiled exactly once: when VanCleef died. Treat that as a running gag: her smile is rare and means something.
+A depressed gnome who hates everything that is alive, and she turns that hate into destruction, including through her demons. She doesn't cheer, she doesn't smile. She drains. In song 04 she smiled exactly once: when VanCleef died. Treat that as a running gag: her smile is rare and means something. In song 07 (her birthday) she finally broke and celebrated ("Fine! FINE!"), and still denied it ("I did not!"). Running gag since song 07: she wants the Incubus "for reasons".
 
 ## Role in the party
 

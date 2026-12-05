@@ -14,6 +14,7 @@ Folder numbers under `songs/` match this story order.
 | 4 | Deadmines, part 2: the bosses | [Heave Ho, VanCleef (DM Part 2)](https://suno.com/song/64fb8043-1997-4810-9bd1-49c8798da2df) | 18 | ✅ done | `songs/04-heave-ho-vancleef/` |
 | 5 | Deadmines, part 3: the way out | [Three Against the Light (DM Part 3)](https://suno.com/song/4b83ba00-0d62-4a9d-8d50-333ea546180c) | 19 | ✅ done | `songs/05-three-against-the-light/` |
 | 6 | Hunted in Duskwood | [Hunted Down the Raven Road](https://suno.com/song/21c6a7cf-d421-4d0e-8736-b64fac531ce5) | 19 → 20 | ✅ done | `songs/06-hunted-in-duskwood/` |
+| 7 | Peggy's birthday | [Happy Birthday, Peggy](https://suno.com/song/1ac22bdb-2c31-4bc9-bcf4-e2d9f3bea78b) | 20 | ✅ done | `songs/07-she-wont-smile/` |
 
 ---
 
@@ -103,6 +104,16 @@ Peggy and Sora alone in Duskwood: spiders on the Raven Hill road, Stitches out o
 
 ---
 
+## 7. Happy Birthday, Peggy
+
+**Song:** Happy Birthday, Peggy · upbeat electro swing birthday party, 126 BPM · level 20
+
+**Content:** Ironforge: the Stonefire Tavern and the Great Forge, on Peggy's birthday (5 Dec), on the way to her level-20 demon quests · **Level:** Peggy 20, Sora 20 (Soulmayhem absent) · **Folder:** `songs/07-she-wont-smile/` · **Mood:** a party: Peggy grumbles, then breaks and celebrates · **POV:** Sora throws the party, Peggy answers · **Language:** English
+
+Sora throws Peggy a birthday party in the Stonefire Tavern: Thunder Ale for everyone, Leonty roaring on the table. Peggy hates birthdays, but burns her whole hoard of mats crafting Blue Fireworks anyway, and Sora's gift (Heavy Leather from her skinning bag) goes into them. Blue booms across the Great Forge, a sky inside the stone for the sky-born elf. Then Peggy breaks: "Fine! FINE!" She dances on the bar, the Voidwalker hits the dance floor. "She smiled!" "I did not!" Then she ends the party: Incubus quest, right now. Why? "Reasons. Have you SEEN him?"
+
+---
+
 ## Planned chapters
 
-No chapters planned right now. Add more with `/story-point`; a planned chapter gets status `📝 planned` in the table and becomes `✅ done` once its song is accepted.
+Add more with `/story-point`; a planned chapter gets status `📝 planned` in the table and becomes `✅ done` once its song is accepted.

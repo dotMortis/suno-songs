@@ -5,7 +5,7 @@
 | Class | Hunter (ranged damage, pet) |
 | Race | Skyborne (spelled with an **e**; self-name *shen'dorei*, "hidden people") |
 | Gender | Female (she/her) |
-| Level | 19 (as of song 05, Dec 2026) |
+| Level | 20 (as of song 07, Dec 2026) |
 | Look | Copper-red short hair, long ears, glowing yellow eyes, pale skin with face markings; brown leather top, olive leggings, dark red boots; bow and dagger (armory, Dec 2026). Skyborne can wear feathers in hair and Zephyr/Wayfinder tattoos |
 | Armory | https://worldofwarcraft.blizzard.com/en-us/forever/eu/armory/character/sora-mortis |
 | Pet | **Leonty**, a cat. **Male (he/him)** |
