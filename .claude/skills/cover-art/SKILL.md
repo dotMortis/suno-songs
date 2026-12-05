@@ -26,7 +26,7 @@ Only characters *present* in the chapter (its Spotlight in `STORY.md`) appear; a
 - **Voidwalker** (with Peggy, beside her): hulking indigo void shape, broad hunched back, heavy arms with stone cuffs, body trailing into a smoke tail instead of legs, violet rim light and aura. Taller than Sora: he is the party's tank.
 - **Sora**: tall, long ears standing nearly upright. Short messy copper-orange hair with tufts on top, a thin copper lock at each side with blue-white tips, thin quill strands sticking out sideways. Bow drawn. No feathers.
 - **Leonty** (with Sora): crouched big cat, blue-white rim line along the back.
-- **Soulmayhem**: long red-brown hair down her back, a mace, a soft golden glow around her (the healer's light).
+- **Soulmayhem**: long red-brown hair falling over her shoulders and down her back, gold rim on the crown and shoulders, a flanged mace hanging at her right side, a soft golden glow around her (the healer's light, gradient `holyglow`). The reference is not in cover 06 (she is absent there): copy her `<g>` group and `holyglow` from `songs/05-three-against-the-light/cover.svg`.
 
 **Nameplates**, WoW style, float above each present character and Leonty: full name in bold `Noto Serif`, size 15, black outline (`paint-order="stroke"`), with a full green health bar under it. Players' names are blue `#6fb8ff`, Leonty's is green `#7fe07f`. The Voidwalker has no name, so no plate. Plates sit just above the tallest point (ears, pigtails) and never overlap each other.
 
@@ -59,6 +59,8 @@ rsvg-convert -w 2000 -h 2000 songs/NN-slug/cover.svg -o songs/NN-slug/cover.png
 ```
 
 `rsvg-convert` substitutes a missing font without warning, so the title font stays `Noto Serif` (installed system font).
+
+Blur filters (fog, haze, clouds) need `filterUnits="userSpaceOnUse" x="-300" y="-300" width="1600" height="1600" color-interpolation-filters="sRGB"`. Without them `rsvg-convert` clips the blur at the shape's bounds (hard band edges) and blurs in linearRGB (teal halos round dark shapes). The reference cover has them.
 
 Done when: `cover.png` renders.
 
