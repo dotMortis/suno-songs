@@ -15,47 +15,73 @@ Done when: you can pre-fill a recommended answer for every question in step 2.
 
 ## 2. Ask the questions
 
-Post the list below as a plain chat message, in the user's language. Put each question on its numbered line with its icon, and put your **recommended answer or example** underneath as a `>` quote. Base the recommendations on step 1 (e.g. the levels from the character files, a level-fitting next dungeon, the last chapter's sound). Skip a question only if the user already answered it. Then stop and wait for the answers.
+Post the questions as a plain chat message, in the user's language. Base every 💡 on step 1 (levels from the character files, a level-fitting next dungeon, the last chapter's sound). Skip a question the user already answered. Then stop and wait.
+
+The chat renders in a terminal, so wrapped lines, `>` quotes and numbered lists come out as a wall of text. Format it like this:
+
+- **Known so far** first: at most 6 short bullets of what the user already told you. No paragraph retelling their message.
+- **One block per question**, blank line between blocks: a bold header line `**N. <icon> <Topic>**`, then two bullets: `❓` the question, `💡` your recommendation.
+- **Short lines.** One question per block, no more than ~80 characters per bullet. If a topic needs two questions, ask the more important one; put the other in the 💡 as an assumption the user can correct.
+- **No** `1.` list syntax, no `>` quotes, no tables. Renumber after skipping, so numbers stay 1, 2, 3…
+- **Close** with one line: `Answer by number (e.g. "3: 20/20, 5: ok"). "ok" takes the 💡.`
 
 ```
-1. 🗺️ **Where does it play?** Dungeon, raid, zone, city or event? Classic version or something new in Forever?
-> 💡 <e.g. Shadowfang Keep (classic), fits level 19–22>
+**Known so far**
+- Duskwood, Peggy + Sora only, Stormwind → Darkshire
+- Spider ambush, Stitches out of the fog, guard cut down
 
-2. ⏳ **Where in the story?** Right after chapter <N>, or somewhere else? One song or a multi-part arc (like Deadmines Part 1–3)?
-> 💡 <e.g. Chapter 5, right after the Deadmines; one song>
+**1. 🗺️ Place**
+- ❓ Dungeon, raid, zone, city or event? Classic or new in Forever?
+- 💡 Shadowfang Keep (classic), fits level 19–22
 
-3. 📈 **Levels?** Peggy / Sora / Soulmayhem at that point.
-> 💡 <current levels from the character files>
+**2. ⏳ Story position**
+- ❓ Right after chapter <N>? One song or a multi-part arc?
+- 💡 Chapter 5, one song
 
-4. 🎒 **What's new?** Spells, pets, gear, mounts, titles since the last chapter.
-> 💡 <e.g. Peggy's Succubus at 20, Sora's Freezing Trap, Soulmayhem's Consecration>
+**3. 📈 Levels**
+- ❓ Peggy / Sora / Soulmayhem at that point?
+- 💡 <current levels from the character files>
 
-5. 👥 **Who else is in the group?** Random players (class, named or nameless), NPC allies, enemies from other players?
-> 💡 <e.g. just the three of us>
+**4. 🎒 What's new**
+- ❓ New spells, pets, gear, mounts, titles since the last chapter?
+- 💡 <e.g. Peggy's Succubus at 20, Sora's Freezing Trap>
 
-6. ⚔️ **What really happened?** Wipes, deaths, clutch heals, loot drama, funny moments, PvP. Or not played yet / invent it later?
-> 💡 <e.g. Peggy pulled the whole courtyard; Soulmayhem healed through it>
+**5. 👥 Group**
+- ❓ Who else was there: random players, NPC allies, other players?
+- 💡 Just the three of us
 
-7. 🎭 **Point of view?** The party, the enemy (like *The Brotherhood Laughed*), a narrator, one character?
-> 💡 The party
+**6. ⚔️ What happened**
+- ❓ Wipes, deaths, clutch moments, loot drama, PvP? Or invent it later?
+- 💡 <e.g. Peggy pulled the whole courtyard; Soulmayhem healed through>
 
-8. 🌟 **Spotlight?** Equal for all three, or does someone carry this chapter?
-> 💡 Equal
+**7. 🎭 Point of view**
+- ❓ The party, the enemy, a narrator, or one character?
+- 💡 The party
 
-9. 🎨 **Mood?** Epic, dark, funny, drinking song, sad, triumphant?
-> 💡 <mood that fits the place>
+**8. 🌟 Spotlight**
+- ❓ Equal for all three, or does someone carry this chapter?
+- 💡 Equal
 
-10. 🎵 **Sound?** Same as last chapter, a new genre (reference artists/songs?), or let the genre research suggest something?
-> 💡 Let the research suggest 2–3 options fitting the story arc
+**9. 🎨 Mood**
+- ❓ Epic, dark, funny, drinking song, sad, triumphant?
+- 💡 <mood that fits the place>
 
-11. 🗣️ **Language?** English, German, mixed?
-> 💡 English
+**10. 🎵 Sound**
+- ❓ Same as last time, a new genre (reference artists?), or research it?
+- 💡 Let the research suggest 2–3 options
 
-12. 🏷️ **Working title?** Any idea, or should I suggest one?
-> 💡 <a title suggestion>
+**11. 🗣️ Language**
+- ❓ English, German or mixed?
+- 💡 English
+
+**12. 🏷️ Working title**
+- ❓ Any idea, or should I suggest one?
+- 💡 <a title suggestion>
+
+Answer by number (e.g. "3: 20/20, 5: ok"). "ok" takes the 💡.
 ```
 
-Done when: the user replied. Answers to 1, 2, 3 and 10 are required; ask again only for those if missing. Mark every other unanswered question as *open*.
+Done when: the user replied. Answers to place, story position, levels and sound are required ("ok" counts); ask again only for those if missing. Mark every other unanswered question as *open*.
 
 ## 3. Research
 

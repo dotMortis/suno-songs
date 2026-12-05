@@ -15,7 +15,7 @@ Songs generated with Suno about our three-player party in **World of Warcraft: F
 
 ### 1. Intake: the chapter
 
-Find the chapter in `STORY.md`. If it isn't there yet, run the `story-point` skill first: it asks the user everything and plans the chapter. If it is there, ask the user only about its *Open* points and the sound choice (if still open), in the same icon-list format the skill uses.
+Find the chapter in `STORY.md`. If it isn't there yet, run the `story-point` skill first: it asks the user everything and plans the chapter. If it is there, ask the user only about its *Open* points and the sound choice (if still open), in the same block format the skill uses (step 2 of `story-point`).
 
 Done when: content, levels, story beats, sound and language are all known.
 
