@@ -5,7 +5,7 @@
 | Class | Hunter (ranged damage, pet) |
 | Race | Skyborne (spelled with an **e**; self-name *shen'dorei*, "hidden people") |
 | Gender | Female (she/her) |
-| Level | 19 (as of song 04, Dec 2026) |
+| Level | 19 (as of song 05, Dec 2026) |
 | Look | Brown hair; Skyborne can wear feathers in hair and Zephyr/Wayfinder tattoos |
 | Pet | **Leonty**, a cat. **Male (he/him)** |
 | Delivery | **Soft and focused.** Whispered, intimate, calm, mysterious; long vowels, few words per line, spoken call-outs ("Pull left. Now."). Tag: `[Verse: soft whispered vocals, calm, intimate, mysterious]` |
@@ -17,7 +17,7 @@ A stealthy hunter who lets Leonty carry the fight (and carry her), but she is th
 
 ## Spotlight warning
 
-Feedback on song 03: **Sora was too much in the background.** She had one verse and one ambush line. Next time give her:
+Feedback on song 04: **Sora was too much in the background.** She had one verse and one ambush line. Next time give her:
 - the chorus line about foresight (e.g. "she saw it coming")
 - a boss fight that is won *because* of her call, not Leonty's claws alone
 - a solo moment (rap verse or spoken call-out: "Pull left. Now.")

@@ -6,7 +6,7 @@ Researched Dec 2026. No reference artists; options picked for the mood (fog, dea
 
 - **Peggy** (aggressive cold rap) and **Sora** (soft whisper) are both easy in every option below; horror genres are built on exactly that contrast: whisper in the dark, then the hit.
 - **Soulmayhem is absent**, so nobody owns the soaring delivery. Recommendation: keep it out of the verses and choruses, and use it **only once, for the final "we'll be back" hook**. Early choruses: Sora whispers the first half, Peggy spits the second half (tension, no release). Final chorus: the same hook, lifted to `confident soaring vocals, triumphant` with the full arrangement. That makes the soaring sound the song's turn from "hunted" to "defiant", and quietly points at the missing paladin (the party will be whole and stronger when it comes back).
-- **Stitches** (villain section): do it like song 04's dead knight: Vocal Gender **unset**, one short section tagged with a male vocal, the rest female. Use "deep", "slow", "menacing", "monstrous" as words, not "growl"/"gravelly" (vocal clarity). Stitches is barely verbal, so short, broken lines work best and are easier for Suno to hold.
+- **Stitches** (villain section): do it like song 05's dead knight: Vocal Gender **unset**, one short section tagged with a male vocal, the rest female. Use "deep", "slow", "menacing", "monstrous" as words, not "growl"/"gravelly" (vocal clarity). Stitches is barely verbal, so short, broken lines work best and are easier for Suno to hold.
 
 ---
 
@@ -78,13 +78,13 @@ witch house, dark horror trap, deep 808 bass, half-time trap drums, dark choir p
 distorted vocals, muffled vocals, vocal fry, lo-fi, sea shanty, accordion, fiddle, gang vocals, pop punk, EDM drop, bubblegum pop, heavy autotune, mumble rap, phonk cowbell, country, schlager
 ```
 
-**Risk**: witch house is traditionally lo-fi with chopped, pitched, smeared vocals, exactly what the user disliked in song 03. Fix: "lo-fi" and "distorted vocals" in Exclude, "clear upfront vocals" in Styles, Weirdness ≤ 30%. Also, trap can flatten the soaring final chorus; tag it `[Final Chorus: confident soaring vocals, triumphant, warm, effortless, full dark choir, key change]`.
+**Risk**: witch house is traditionally lo-fi with chopped, pitched, smeared vocals, exactly what the user disliked in song 04. Fix: "lo-fi" and "distorted vocals" in Exclude, "clear upfront vocals" in Styles, Weirdness ≤ 30%. Also, trap can flatten the soaring final chorus; tag it `[Final Chorus: confident soaring vocals, triumphant, warm, effortless, full dark choir, key change]`.
 
 ---
 
 ## More Options (all three)
 
-- Vocal Gender: **leave unset** (the Stitches section is male; the section tags assign voices, as in song 04). If Stitches comes out female, try one take with Vocal Gender Female and the villain lines as a spoken/whispered male part, or drop him to a short spoken line.
+- Vocal Gender: **leave unset** (the Stitches section is male; the section tags assign voices, as in song 05). If Stitches comes out female, try one take with Vocal Gender Female and the villain lines as a spoken/whispered male part, or drop him to a short spoken line.
 - Weirdness: 30–35%. Style Influence: 80% (82% for A).
 - Max Mode: Off for tests, On for the final take (helps the quiet-to-chase switches).
 - Duration Auto, Variety 0, My Taste Off (see `reference/suno.md`).

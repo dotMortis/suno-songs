@@ -5,7 +5,7 @@
 | Class | Paladin (healer) |
 | Race | Human |
 | Gender | Female (she/her) |
-| Level | 19 (as of song 04, Dec 2026) |
+| Level | 19 (as of song 05, Dec 2026) |
 | Look | Red-brown hair |
 | Delivery | **Confident and soaring.** Triumphant, warm, effortless, almost bored by danger; big held notes, leads the chorus and the key change. Tag: `[Verse: confident soaring vocals, triumphant, warm, effortless]` |
 
@@ -28,4 +28,4 @@ Later unlocks: Flash of Light (20), Consecration (20), Divine Shield (34), Bless
 - "heals before the blow"
 - "Holy Light already landing while the blade is in the air"
 - bottomless mana, "spams it like she doesn't care"
-- "a light that never dies" (used in the song 03 chorus, can become her signature)
+- "a light that never dies" (used in the song 04 chorus, can become her signature)

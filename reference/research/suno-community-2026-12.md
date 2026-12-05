@@ -398,7 +398,7 @@ These are options; our files don't cover them.
 **Workflow**
 
 - Generate 4–6 takes, pick the best, fix with Replace Section (2–5 tries per section), and download once.
-- Consider a Persona built from the best clean take of song 04 for series consistency, after testing that it can still switch deliveries.
+- Consider a Persona built from the best clean take of song 05 for series consistency, after testing that it can still switch deliveries.
 
 **Worth one A/B test each:**
 

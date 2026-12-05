@@ -1,6 +1,6 @@
 # Heave Ho, VanCleef
 
-Song 03, Dec 2026. Content: The Deadmines (classic), party at level 18. Alt title: *Down in the Deadmines*.
+Song 04, Dec 2026. Content: The Deadmines (classic), party at level 18. Alt title: *Down in the Deadmines*.
 
 ## The run
 

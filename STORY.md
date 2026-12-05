@@ -9,10 +9,11 @@ Folder numbers under `songs/` match this story order.
 | # | Chapter | Song | Level | Status | Folder |
 |---|---|---|---|---|---|
 | 1 | The adventure begins | [Back At It Again](https://suno.com/song/5c2e5a26-eee8-4762-8f1a-2f688c6e8241) | – | ✅ done | `songs/01-back-at-it-again/` |
-| 2 | Deadmines, part 1: the way in | [The Brotherhood Laughed (DM Part 1)](https://suno.com/song/c12c4e7c-0b0f-46b6-8f66-833dca071376) | 18 | ✅ done | `songs/02-the-brotherhood-laughed/` |
-| 3 | Deadmines, part 2: the bosses | [Heave Ho, VanCleef (DM Part 2)](https://suno.com/song/64fb8043-1997-4810-9bd1-49c8798da2df) | 18 | ✅ done | `songs/03-heave-ho-vancleef/` |
-| 4 | Deadmines, part 3: the way out | [Three Against the Light (DM Part 3)](https://suno.com/song/4b83ba00-0d62-4a9d-8d50-333ea546180c) | 19 | ✅ done | `songs/04-three-against-the-light/` |
-| 5 | Hunted in Duskwood | [Hunted Down the Raven Road](https://suno.com/song/9d661305-8b64-4509-a536-764914046441) | 19 → 20 | ✅ done | `songs/05-hunted-in-duskwood/` |
+| 2 | The Forever Journey | – | 1 → 18 | 📝 planned | `songs/02-the-forever-journey/` |
+| 3 | Deadmines, part 1: the way in | [The Brotherhood Laughed (DM Part 1)](https://suno.com/song/c12c4e7c-0b0f-46b6-8f66-833dca071376) | 18 | ✅ done | `songs/03-the-brotherhood-laughed/` |
+| 4 | Deadmines, part 2: the bosses | [Heave Ho, VanCleef (DM Part 2)](https://suno.com/song/64fb8043-1997-4810-9bd1-49c8798da2df) | 18 | ✅ done | `songs/04-heave-ho-vancleef/` |
+| 5 | Deadmines, part 3: the way out | [Three Against the Light (DM Part 3)](https://suno.com/song/4b83ba00-0d62-4a9d-8d50-333ea546180c) | 19 | ✅ done | `songs/05-three-against-the-light/` |
+| 6 | Hunted in Duskwood | [Hunted Down the Raven Road](https://suno.com/song/9d661305-8b64-4509-a536-764914046441) | 19 → 20 | ✅ done | `songs/06-hunted-in-duskwood/` |
 
 ---
 
@@ -22,31 +23,58 @@ Folder numbers under `songs/` match this story order.
 
 The party is back in Azeroth: World of Warcraft: Forever has launched and the three of them start out together. It was made outside this repo, so only the Suno style is stored here; lyrics and story notes are still missing.
 
-## 2. Deadmines, part 1: the way in
+## 2. The Forever Journey *(planned)*
+
+**Content:** Zephras Isle → Dun Morogh → Loch Modan → the Hall of Thanes (new Forever dungeon under Ironforge; the user confirmed Ironforge) → Westfall Deadmines prequests · **Level:** Peggy 1 → 18, Sora 1 → 18 (Soulmayhem levels on her own) · **Folder:** `songs/02-the-forever-journey/` · **Mood:** warm, laid-back, cozy adventure → one ominous turn at the end: "that's where the real fun began" · **POV:** the party (Peggy and Sora) · **Language:** English
+
+**Story**
+- Two starts: Sora on Zephras Isle, where she skins Prideclaws in the Shen'dar Highlands and then tames one at 10: Leonty, blue and white. Skyship to Dalaran, portal down. Peggy wakes in the snow of Coldridge, a tiny scowling gnome with an Imp.
+- Dun Morogh together: Kharanos, snow, and far too many wendigos in the Grizzled Den (manes, Frosthowl, "Secure the Mountain"). Peggy's Voidwalker arrives at 10 and becomes the duo's tank.
+- The boar ribs (Beer Basted Boar Ribs, Kharanos): same kills, separate loot. Peggy ends up with 20 ribs for a quest that needs 5, while Sora is still stuck on 3/5. The running gag of the chapter.
+- Professions: Peggy mines and takes Engineering, then just sits on her mats; she never sees the point. Sora skins and does Leatherworking: leather armour and armour patches for both of them.
+- Campfires every night: Sora's Leatherworking camp tent (rested XP) and Skinning camp chair. Forever's camping, quiet and warm.
+- Loch Modan: Thelsamar, the dam, the lake, more quests, more mats in Peggy's bags.
+- The Hall of Thanes, the first dungeon, under the High Seat in Ironforge, against the Dark Iron tomb robbers: Faldrim Anvilmar's stone curse, the Ghostly Attendant's "No... rest...", Magmatus's Fire Nova, Plunder's knock-back, and Durgen Dirgehammer, who fears the fear-caster. Dark Iron engineers throw dynamite at them, the stuff Peggy never crafted. Everything goes fine. Durgen's head and the treaty tablet go back to Magni.
+- Westfall: Gryan Stoutmantle, the People's Militia, the Defias chain. Level 18 on the prequests. Moonbrook on the horizon, the mine's mouth below. Then the turn: "that's where the real fun began."
+
+**Spotlight**
+- Peggy: the Voidwalker holds every pull of the Hall of Thanes (no tank, no healer, just her demon), and her Drain Life keeps the duo going. Durgen fears *her* for once, and she's back up with nothing but contempt. Her engineering mats stay untouched while Dark Iron dynamite flies past her head.
+- Sora: Leonty's Prowl opens every pull; she reads Plunder's knock-back first and calls the position ("Back to the wall. Now."), and she shoots the blasting-powder kegs before the engineers can use them. Meanwhile she's patching both their armour by the fire.
+- Soulmayhem: not with them. One soaring line at the very end, as a hint of the healer waiting at the Deadmines.
+
+**Area flavour:** Magni's "tell that old Wildhammer rockhugger Farsen to pay me a proper visit"; Earthseer Farsen reading Dark Iron runes ("my Dark Iron is a bit rusty"); Skyborne hit harder against elementals (Magmatus, the Rime's Wrath ice elementals); Peggy's Mining Lodestone, a melee buff that is useless to a warlock; Wiley the Black in Lakeshire: "So, Stoutmantle sent you? Well, I owe him."
+
+**Sound:** A, acoustic folk-hop campfire, 88 BPM (see `sound.md`).
+
+**Open:** none
+
+---
+
+## 3. Deadmines, part 1: the way in
 
 **Song:** The Brotherhood Laughed (DM Part 1) · pirate sea shanty, 6/8 · 4:26 · level 18
 
 Told from the Defias crew's point of view. A random druid tank fights alone in the mine for an hour while the others are still on the way. Peggy dies about ten times and keeps walking back as a ghost. Sora slips through every ambush, calls the pull and arrives on 1 HP. Soulmayhem never runs dry and brings the bear back with Lay on Hands. A rogue stealths in unseen. Once all five are in, Peggy's Fear sends the Brotherhood running from their own mine.
 
-## 3. Deadmines, part 2: the bosses
+## 4. Deadmines, part 2: the bosses
 
 **Song:** Heave Ho, VanCleef (DM Part 2) · shanty metalcore, 145 BPM · 3:14 · level 18
 
 The boss run: down under the Moonbrook barn, with Peggy's Voidwalker as the tank. Rhahk'Zor, Sneed's Shredder (Sora reads the fear), Gilnid (the heal is already landing), the cannon and the iron door, Mr. Smite, Captain Greenskin, and VanCleef on his ship. Sora spots the stealthed Blackguards, VanCleef falls, and Peggy smiles.
 
-## 4. Deadmines, part 3: the way out
+## 5. Deadmines, part 3: the way out
 
 **Song:** Three Against the Light (DM Part 3) · pirate sea shanty with a male villain verse · 4:08 · level 19
 
 The druid and the rogue are gone; only the three are left. Cookie on the Juggernaut, the secret exit to the hilltop above Moonbrook with VanCleef's head in the bag, and then an ambush by a Forsaken Horde paladin in the Dagger Hills. Soulmayhem outlasts his heals, Sora controls him with Concussive Shot and Wing Clip and calls the moment, and Peggy finishes him with Fear and Drain Soul.
 
-## 5. Hunted in Duskwood
+## 6. Hunted in Duskwood
 
 **Song:** Hunted Down the Raven Road · horror synthwave, 116 BPM, with a male Stitches bridge · 3:27 · level 19 → 20
 
 Peggy and Sora alone in Duskwood: spiders on the Raven Hill road, Stitches out of the fog (Peggy's Fear fails, a Night Watch guard dies buying them seconds), Sora's line breaks his sight, water at the Raven Hill well, Rabies wolves on the way back, level 20 in Darkshire. "We'll be back, stronger, you'll see."
 
-**Content:** Duskwood (classic zone): Darkshire, the Raven Hill road, Stitches · **Level:** Peggy 19 → 20, Sora 19 → 20 (Soulmayhem absent) · **Folder:** `songs/05-hunted-in-duskwood/` · **Mood:** dark, tense horror chase → exhausted relief → defiant "we'll be back" · **POV:** the party (Peggy and Sora), plus one short verse or bridge from Stitches as the hunter in the fog · **Language:** English
+**Content:** Duskwood (classic zone): Darkshire, the Raven Hill road, Stitches · **Level:** Peggy 19 → 20, Sora 19 → 20 (Soulmayhem absent) · **Folder:** `songs/06-hunted-in-duskwood/` · **Mood:** dark, tense horror chase → exhausted relief → defiant "we'll be back" · **POV:** the party (Peggy and Sora), plus one short verse or bridge from Stitches as the hunter in the fog · **Language:** English
 
 **Story**
 - Only two of three: Peggy and Sora leave Stormwind and walk through Elwynn into the dark of Duskwood. Soulmayhem is off on her own mission; nobody knows where. No healer this time.

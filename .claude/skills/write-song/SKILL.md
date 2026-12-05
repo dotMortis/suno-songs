@@ -79,7 +79,7 @@ Done when: Styles is under 450 characters, Exclude has at most 5 items, and ever
 
 ## 6. Deliver
 
-Write `songs/NN-slug/song.md` in the format of `songs/04-three-against-the-light/song.md`: title, the run story, lyrics in a code block, Styles, Exclude Styles, More Options. Add a short **Generation plan**: model v6 (v6-mini for a cheap structure draft), 4–6 takes, then Replace Section for weak parts, Remaster → Subtle if vocals are crunchy, Max Mode for the final take.
+Write `songs/NN-slug/song.md` in the format of `songs/05-three-against-the-light/song.md`: title, the run story, lyrics in a code block, Styles, Exclude Styles, More Options. Add a short **Generation plan**: model v6 (v6-mini for a cheap structure draft), 4–6 takes, then Replace Section for weak parts, Remaster → Subtle if vocals are crunchy, Max Mode for the final take.
 
 Show the same content in chat, followed by the balance check from step 4 in one line per character.
 

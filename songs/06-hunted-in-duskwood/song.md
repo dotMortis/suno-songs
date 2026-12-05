@@ -1,6 +1,6 @@
 # Hunted Down the Raven Road
 
-Song 05, Dec 2026. Content: Duskwood (classic zone): Darkshire, the Raven Hill road, Stitches. Party: Peggy and Sora, 19 → 20. Soulmayhem is away on her own mission: no healer. Alt title: *Hunted in Duskwood*.
+Song 06, Dec 2026. Content: Duskwood (classic zone): Darkshire, the Raven Hill road, Stitches. Party: Peggy and Sora, 19 → 20. Soulmayhem is away on her own mission: no healer. Alt title: *Hunted in Duskwood*.
 
 ## The run
 

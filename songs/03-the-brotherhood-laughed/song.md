@@ -1,6 +1,6 @@
 # The Brotherhood Laughed
 
-Song 02, Dec 2026. Content: The Deadmines (classic), told from the Defias crew's point of view. Party: Peggy, Sora, Soulmayhem (level 18) plus two random players, a druid tank and a rogue. Alt title: *Ten Graves for a Gnome*.
+Song 03, Dec 2026. Content: The Deadmines (classic), told from the Defias crew's point of view. Party: Peggy, Sora, Soulmayhem (level 18) plus two random players, a druid tank and a rogue. Alt title: *Ten Graves for a Gnome*.
 
 ## The run (as the Defias saw it)
 
