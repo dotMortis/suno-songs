@@ -53,7 +53,7 @@ Done when: every section of the map is written.
 
 Run every check and fix before showing anything:
 
-1. **Balance:** for each present character, point to her verse, her decisive line and her chorus line. Compare line counts; no character has under two-thirds of the leader's lines.
+1. **Balance:** for each present character, point to her verse, her decisive line and her chorus line. Compare **word counts** (airtime), not line counts: a rap line has ~10 words, a whisper line ~3, so even line counts can hide a 2:1 split. No character has under two-thirds of the leader's words; give a whisper character more or longer sections instead of longer lines. Also check who *tells* each character's story: her own beats belong in her own sections, not in another character's verse.
 2. **Length:** measure the lyrics block (`wc -m`): 1,800–2,200 chars is the target, 3,000 the hard stop.
 3. **Lines:** read each section aloud in its delivery. Lines in the same position stay within ±2 syllables; whisper lines are short; chorus lines end on open vowels.
 4. **Headers:** each one has a delivery and an arrangement cue, 2–4 short cues, nothing that could be sung. Words like "distorted", "gravelly", "raspy", "lo-fi" stay away from vocal cues.
