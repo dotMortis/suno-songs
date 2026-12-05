@@ -1,0 +1,502 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000">
+  <!-- Series: WoW Forever party covers. Accent: electro swing birthday party, Ironforge's Great Forge, blue fireworks. -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#05060c"/>
+      <stop offset="0.35" stop-color="#0d1430"/>
+      <stop offset="0.55" stop-color="#1a1f46"/>
+      <stop offset="0.68" stop-color="#5a2a14"/>
+      <stop offset="1" stop-color="#0a0706"/>
+    </linearGradient>
+    <radialGradient id="burstglow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#6fd0ff" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#6fd0ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vaultlight" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#3f7fc8" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#3f7fc8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="forgeglow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff9a3a" stop-opacity="0.75"/>
+      <stop offset="0.5" stop-color="#ff6a1a" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#ff6a1a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rayfade" gradientUnits="userSpaceOnUse" x1="0" y1="250" x2="0" y2="560">
+      <stop offset="0" stop-color="#f2c45a" stop-opacity="0"/>
+      <stop offset="1" stop-color="#f2c45a" stop-opacity="0.16"/>
+    </linearGradient>
+    <linearGradient id="lava" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd36a"/>
+      <stop offset="1" stop-color="#ff5a10"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a1810"/>
+      <stop offset="1" stop-color="#07090a"/>
+    </linearGradient>
+    <radialGradient id="wandglow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff5a4a"/>
+      <stop offset="1" stop-color="#ff2a2a" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur3" filterUnits="userSpaceOnUse" x="-300" y="-300" width="1600" height="1600" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="3"/></filter>
+    <filter id="blur8" filterUnits="userSpaceOnUse" x="-300" y="-300" width="1600" height="1600" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="8"/></filter>
+    <filter id="blur20" filterUnits="userSpaceOnUse" x="-300" y="-300" width="1600" height="1600" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="20"/></filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7" result="n"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.08"/></feComponentTransfer>
+    </filter>
+    <radialGradient id="vignette" cx="0.5" cy="0.45" r="0.75">
+      <stop offset="0.55" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0.75"/>
+    </radialGradient>
+    <linearGradient id="fadeDown" gradientUnits="userSpaceOnUse" x1="0" y1="600" x2="0" y2="700">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#000"/>
+    </linearGradient>
+    <mask id="sink" maskUnits="userSpaceOnUse" x="0" y="0" width="1000" height="1000"><rect width="1000" height="1000" fill="url(#fadeDown)"/></mask>
+    <radialGradient id="voidglow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8a5cff" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#8a5cff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="voidbody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1a1230"/>
+      <stop offset="0.7" stop-color="#120c22"/>
+      <stop offset="1" stop-color="#2a1c55" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Vault "sky": Ironforge has no sky, the fireworks make one -->
+  <rect width="1000" height="1000" fill="url(#sky)"/>
+  <ellipse cx="500" cy="370" rx="420" ry="230" fill="url(#vaultlight)"/>
+
+  <!-- Art-deco sunburst behind the forge (electro swing motif) -->
+  <path fill="url(#rayfade)" d="M500 560 L-200 560 L-199 529 Z M500 560 L-189 438 L-183 408 Z M500 560 L-158 321 L-146 291 Z M500 560 L-106 210 L-90 183 Z M500 560 L-36 110 L-15 86 Z M500 560 L50 24 L75 4 Z M500 560 L150 -46 L178 -61 Z M500 560 L261 -98 L290 -108 Z M500 560 L378 -129 L410 -134 Z M500 560 L500 -140 L531 -139 Z M500 560 L622 -129 L652 -123 Z M500 560 L739 -98 L769 -86 Z M500 560 L850 -46 L877 -30 Z M500 560 L950 24 L974 45 Z M500 560 L1036 110 L1056 135 Z M500 560 L1106 210 L1121 238 Z M500 560 L1158 321 L1168 350 Z M500 560 L1189 438 L1194 470 Z M500 560 L1200 560 L1199 591 Z"/>
+
+  <!-- Stone vault ribs -->
+  <g fill="none" stroke="#04050a" stroke-width="26" opacity="0.9">
+    <path d="M60 640 C80 330 260 250 500 245 C740 250 920 330 940 640"/>
+  </g>
+  <g fill="none" stroke="#6fd0ff" stroke-width="1.5" opacity="0.35">
+    <path d="M74 640 C94 345 270 262 500 258 C730 262 906 345 926 640"/>
+  </g>
+
+  <!-- Fireworks: Blue Firework bursts under the stone -->
+  <g transform="translate(500 385)">
+<circle r="156.25" fill="url(#burstglow)" opacity="0.8"/>
+<g stroke="#6fd0ff" stroke-width="2.4" stroke-linecap="round" fill="none">
+<path d="M22.5 -0.1 Q71.1 0.8 119.8 9.7" opacity="0.90"/>
+<path d="M22.1 4.4 Q69.0 14.8 116.0 33.3" opacity="0.68"/>
+<path d="M20.1 10.1 Q59.3 30.7 98.5 59.3" opacity="0.90"/>
+<path d="M18.2 13.3 Q58.6 43.8 99.0 82.3" opacity="0.70"/>
+<path d="M14.8 16.9 Q45.2 52.7 75.6 96.5" opacity="0.67"/>
+<path d="M9.6 20.4 Q27.4 59.4 45.3 106.5" opacity="0.83"/>
+<path d="M4.6 22.0 Q14.0 68.1 23.3 122.2" opacity="0.65"/>
+<path d="M0.0 22.5 Q0.1 67.7 0.2 120.9" opacity="0.94"/>
+<path d="M-4.1 22.1 Q-11.5 62.9 -19.0 111.7" opacity="0.77"/>
+<path d="M-10.2 20.1 Q-28.9 58.0 -47.7 103.9" opacity="0.76"/>
+<path d="M-14.5 17.2 Q-47.4 57.3 -80.4 105.5" opacity="0.79"/>
+<path d="M-17.3 14.4 Q-47.1 40.0 -76.9 73.7" opacity="0.77"/>
+<path d="M-20.1 10.2 Q-54.4 28.6 -88.8 55.1" opacity="0.78"/>
+<path d="M-22.2 3.9 Q-72.5 13.8 -122.9 31.7" opacity="0.74"/>
+<path d="M-22.5 -0.9 Q-72.7 -2.0 -123.0 4.9" opacity="0.63"/>
+<path d="M-22.1 -4.1 Q-69.1 -11.8 -116.1 -11.5" opacity="0.69"/>
+<path d="M-20.4 -9.5 Q-61.9 -27.8 -103.5 -38.1" opacity="0.82"/>
+<path d="M-17.9 -13.6 Q-49.0 -36.3 -80.0 -51.0" opacity="0.73"/>
+<path d="M-14.0 -17.6 Q-44.9 -55.3 -75.8 -85.0" opacity="0.74"/>
+<path d="M-10.4 -19.9 Q-33.9 -63.7 -57.4 -99.5" opacity="0.84"/>
+<path d="M-5.2 -21.9 Q-16.2 -67.1 -27.2 -104.3" opacity="0.75"/>
+<path d="M-0.3 -22.5 Q-0.8 -60.7 -1.2 -90.8" opacity="0.72"/>
+<path d="M4.6 -22.0 Q13.3 -62.3 21.9 -94.5" opacity="0.74"/>
+<path d="M10.6 -19.8 Q29.7 -54.2 48.7 -80.6" opacity="0.60"/>
+<path d="M14.4 -17.2 Q40.8 -47.7 67.1 -70.1" opacity="0.62"/>
+<path d="M17.4 -14.2 Q55.8 -44.5 94.1 -66.7" opacity="0.63"/>
+<path d="M20.7 -8.9 Q64.7 -26.8 108.7 -36.7" opacity="0.90"/>
+<path d="M21.8 -5.5 Q58.9 -13.8 95.9 -14.1" opacity="0.83"/>
+</g>
+<g fill="#e6f7ff">
+<circle cx="126.0" cy="26.7" r="1.8"/>
+<circle cx="126.8" cy="56.9" r="2.2"/>
+<circle cx="101.3" cy="76.1" r="2.7"/>
+<circle cx="92.0" cy="104.5" r="2.2"/>
+<circle cx="60.2" cy="108.3" r="2.7"/>
+<circle cx="40.1" cy="127.2" r="2.8"/>
+<circle cx="14.0" cy="136.7" r="1.9"/>
+<circle cx="-12.8" cy="126.1" r="2.9"/>
+<circle cx="-40.2" cy="127.4" r="2.5"/>
+<circle cx="-61.5" cy="110.4" r="2.8"/>
+<circle cx="-87.3" cy="99.8" r="2.9"/>
+<circle cx="-105.7" cy="78.9" r="1.8"/>
+<circle cx="-115.0" cy="52.7" r="2.0"/>
+<circle cx="-117.5" cy="25.7" r="2.6"/>
+<circle cx="-126.4" cy="-1.7" r="2.2"/>
+<circle cx="-111.3" cy="-26.4" r="2.3"/>
+<circle cx="-108.0" cy="-55.4" r="1.8"/>
+<circle cx="-89.8" cy="-77.3" r="1.7"/>
+<circle cx="-65.8" cy="-92.3" r="2.7"/>
+<circle cx="-41.2" cy="-105.4" r="2.2"/>
+<circle cx="-13.4" cy="-106.7" r="2.7"/>
+<circle cx="13.7" cy="-108.8" r="2.4"/>
+<circle cx="39.0" cy="-98.9" r="1.8"/>
+<circle cx="66.5" cy="-93.3" r="2.0"/>
+<circle cx="85.4" cy="-72.9" r="2.7"/>
+<circle cx="99.1" cy="-49.8" r="1.6"/>
+<circle cx="124.7" cy="-31.1" r="2.1"/>
+<circle cx="128.5" cy="-2.0" r="1.9"/>
+</g>
+<circle r="15.0" fill="#e6f7ff" opacity="0.9"/>
+</g>
+  <g transform="translate(285 350)">
+<circle r="77.5" fill="url(#burstglow)" opacity="0.8"/>
+<g stroke="#9fdcff" stroke-width="1.8" stroke-linecap="round" fill="none">
+<path d="M11.2 -0.3 Q34.9 -2.3 58.6 3.6" opacity="0.77"/>
+<path d="M10.5 3.9 Q30.2 9.7 49.9 23.6" opacity="0.84"/>
+<path d="M8.5 7.2 Q26.9 21.2 45.2 43.1" opacity="0.90"/>
+<path d="M6.0 9.4 Q19.2 28.8 32.4 56.2" opacity="0.73"/>
+<path d="M1.8 11.0 Q5.2 30.8 8.6 58.5" opacity="0.71"/>
+<path d="M-2.3 10.9 Q-7.4 34.1 -12.6 65.2" opacity="0.64"/>
+<path d="M-5.5 9.7 Q-17.3 28.9 -29.0 56.1" opacity="0.88"/>
+<path d="M-8.9 6.8 Q-26.3 18.5 -43.8 38.3" opacity="0.63"/>
+<path d="M-10.6 3.4 Q-34.4 9.4 -58.2 23.3" opacity="0.78"/>
+<path d="M-11.2 0.0 Q-32.8 -1.4 -54.5 5.1" opacity="0.87"/>
+<path d="M-10.6 -3.5 Q-29.2 -11.2 -47.9 -11.0" opacity="0.94"/>
+<path d="M-8.8 -6.8 Q-28.0 -23.2 -47.1 -31.5" opacity="0.85"/>
+<path d="M-5.2 -9.9 Q-16.8 -33.2 -28.4 -48.5" opacity="0.63"/>
+<path d="M-1.6 -11.0 Q-4.4 -31.0 -7.1 -42.9" opacity="0.64"/>
+<path d="M2.0 -11.0 Q5.4 -31.0 8.8 -43.1" opacity="0.85"/>
+<path d="M6.0 -9.4 Q18.4 -30.2 30.7 -43.0" opacity="0.78"/>
+<path d="M8.5 -7.2 Q26.6 -24.2 44.8 -33.1" opacity="0.63"/>
+<path d="M10.4 -4.0 Q33.8 -14.6 57.1 -17.1" opacity="0.67"/>
+</g>
+<g fill="#ffffff">
+<circle cx="57.8" cy="16.4" r="2.7"/>
+<circle cx="48.3" cy="34.1" r="2.4"/>
+<circle cx="43.0" cy="57.5" r="2.0"/>
+<circle cx="20.3" cy="62.0" r="2.8"/>
+<circle cx="0.0" cy="64.7" r="2.3"/>
+<circle cx="-21.2" cy="64.4" r="1.6"/>
+<circle cx="-38.8" cy="52.5" r="2.5"/>
+<circle cx="-48.9" cy="34.4" r="1.9"/>
+<circle cx="-64.7" cy="17.6" r="2.5"/>
+<circle cx="-55.8" cy="-3.6" r="1.9"/>
+<circle cx="-52.4" cy="-24.1" r="2.1"/>
+<circle cx="-39.4" cy="-40.8" r="2.6"/>
+<circle cx="-21.8" cy="-53.8" r="2.1"/>
+<circle cx="-0.0" cy="-54.0" r="1.6"/>
+<circle cx="20.2" cy="-49.3" r="2.8"/>
+<circle cx="36.4" cy="-37.1" r="2.3"/>
+<circle cx="50.3" cy="-22.8" r="2.7"/>
+<circle cx="57.1" cy="-3.9" r="2.3"/>
+</g>
+<circle r="7.4" fill="#ffffff" opacity="0.9"/>
+</g>
+  <g transform="translate(725 335)">
+<circle r="90.0" fill="url(#burstglow)" opacity="0.8"/>
+<g stroke="#4fb0ff" stroke-width="1.9" stroke-linecap="round" fill="none">
+<path d="M13.0 -0.3 Q41.6 -2.1 70.2 4.1" opacity="0.64"/>
+<path d="M12.3 4.2 Q37.3 11.5 62.3 26.9" opacity="0.91"/>
+<path d="M10.5 7.6 Q33.8 23.4 57.2 47.2" opacity="0.62"/>
+<path d="M7.5 10.6 Q24.3 33.0 41.0 63.4" opacity="0.62"/>
+<path d="M4.6 12.1 Q13.9 35.6 23.2 67.1" opacity="0.75"/>
+<path d="M-0.3 13.0 Q-0.8 34.9 -1.2 64.8" opacity="0.76"/>
+<path d="M-4.3 12.2 Q-12.2 33.9 -20.1 63.5" opacity="0.64"/>
+<path d="M-7.2 10.8 Q-19.8 28.8 -32.5 54.7" opacity="0.67"/>
+<path d="M-10.6 7.5 Q-31.7 21.2 -52.7 42.9" opacity="0.76"/>
+<path d="M-12.2 4.2 Q-38.1 12.1 -63.9 27.9" opacity="0.89"/>
+<path d="M-12.9 -0.6 Q-38.0 -3.0 -63.1 2.7" opacity="0.64"/>
+<path d="M-12.5 -3.5 Q-33.9 -10.6 -55.3 -9.7" opacity="0.75"/>
+<path d="M-10.2 -8.0 Q-30.6 -25.2 -51.1 -34.5" opacity="0.87"/>
+<path d="M-7.7 -10.4 Q-24.3 -33.7 -40.8 -49.0" opacity="0.71"/>
+<path d="M-3.6 -12.4 Q-9.9 -35.0 -16.1 -49.5" opacity="0.85"/>
+<path d="M-0.4 -13.0 Q-1.2 -40.0 -2.0 -58.9" opacity="0.76"/>
+<path d="M3.8 -12.4 Q11.8 -39.8 19.8 -59.1" opacity="0.77"/>
+<path d="M7.8 -10.4 Q21.9 -30.4 36.0 -42.4" opacity="0.82"/>
+<path d="M10.4 -7.7 Q30.2 -23.5 49.9 -31.2" opacity="0.76"/>
+<path d="M12.4 -3.6 Q33.6 -10.9 54.9 -10.2" opacity="0.67"/>
+</g>
+<g fill="#dff2ff">
+<circle cx="64.8" cy="17.5" r="2.4"/>
+<circle cx="61.9" cy="38.8" r="2.1"/>
+<circle cx="54.6" cy="61.8" r="1.7"/>
+<circle cx="33.8" cy="73.6" r="2.6"/>
+<circle cx="12.0" cy="83.0" r="2.0"/>
+<circle cx="-11.6" cy="80.4" r="2.4"/>
+<circle cx="-34.2" cy="74.2" r="2.9"/>
+<circle cx="-46.4" cy="53.6" r="2.8"/>
+<circle cx="-59.0" cy="37.2" r="2.6"/>
+<circle cx="-70.0" cy="18.3" r="2.7"/>
+<circle cx="-74.1" cy="-4.5" r="2.9"/>
+<circle cx="-67.1" cy="-27.0" r="1.8"/>
+<circle cx="-50.4" cy="-43.2" r="1.6"/>
+<circle cx="-34.9" cy="-61.3" r="2.0"/>
+<circle cx="-11.5" cy="-65.7" r="1.8"/>
+<circle cx="10.6" cy="-59.8" r="2.8"/>
+<circle cx="32.1" cy="-55.9" r="2.7"/>
+<circle cx="51.3" cy="-44.1" r="2.3"/>
+<circle cx="62.3" cy="-24.5" r="1.8"/>
+<circle cx="69.2" cy="-3.8" r="2.5"/>
+</g>
+<circle r="8.6" fill="#dff2ff" opacity="0.9"/>
+</g>
+  <g transform="translate(390 300)">
+<circle r="35.0" fill="url(#burstglow)" opacity="0.8"/>
+<g stroke="#bfe9ff" stroke-width="1.4" stroke-linecap="round" fill="none">
+<path d="M5.0 -0.0 Q15.1 -2.9 25.2 2.2" opacity="0.66"/>
+<path d="M4.4 2.5 Q12.0 3.9 19.6 13.3" opacity="0.63"/>
+<path d="M2.5 4.4 Q6.9 9.4 11.3 22.4" opacity="0.75"/>
+<path d="M-0.2 5.0 Q-0.8 13.5 -1.4 30.0" opacity="0.66"/>
+<path d="M-2.4 4.5 Q-7.0 10.3 -11.5 24.1" opacity="0.91"/>
+<path d="M-4.3 2.6 Q-12.9 5.0 -21.4 15.4" opacity="0.87"/>
+<path d="M-5.0 -0.1 Q-15.8 -3.3 -26.6 1.5" opacity="0.70"/>
+<path d="M-4.4 -2.4 Q-12.5 -9.7 -20.6 -9.1" opacity="0.69"/>
+<path d="M-2.6 -4.3 Q-7.7 -15.5 -12.8 -18.7" opacity="0.67"/>
+<path d="M-0.1 -5.0 Q-0.4 -17.2 -0.6 -21.3" opacity="0.92"/>
+<path d="M2.4 -4.4 Q6.4 -14.9 10.5 -17.4" opacity="0.69"/>
+<path d="M4.3 -2.6 Q12.8 -10.7 21.4 -10.8" opacity="0.83"/>
+</g>
+<circle r="3.4" fill="#ffffff" opacity="0.9"/>
+</g>
+  <!-- rocket trail from Peggy's wand -->
+  <path fill="none" stroke="#bfe9ff" stroke-width="2" stroke-dasharray="2 7" stroke-linecap="round" opacity="0.7" d="M492 783 C500 680 492 560 500 470"/>
+
+  <!-- The Great Forge: giant anvil on its stepped pedestal, lit from below -->
+  <ellipse cx="500" cy="600" rx="330" ry="150" fill="url(#forgeglow)"/>
+  <g mask="url(#sink)">
+    <!-- far city walls -->
+    <path fill="#140c10" d="M0 640 L0 560 L120 560 L120 520 L200 520 L200 560 L300 560 L300 600 L700 600 L700 560 L800 560 L800 520 L880 520 L880 560 L1000 560 L1000 640 Z"/>
+    <!-- pedestal -->
+    <path fill="#120a0a" d="M300 700 L320 620 L360 610 L370 580 L630 580 L640 610 L680 620 L700 700 Z"/>
+    <!-- anvil -->
+    <path fill="#0b0708" d="M330 470 L690 470 C690 494 660 506 610 510 L585 512 C570 518 560 534 560 552 L560 562 L600 568 L610 586 L390 586 L400 568 L440 562 L440 552 C440 534 430 518 415 512 L380 510 C340 508 300 500 268 478 C288 474 310 472 330 470 Z"/>
+    <!-- glow rims -->
+    <path fill="none" stroke="#ffb256" stroke-width="2.5" opacity="0.9" d="M268 478 C300 500 340 508 380 510 L415 512 M585 512 L610 510 C660 506 690 494 690 470"/>
+    <path fill="none" stroke="#6fd0ff" stroke-width="2" opacity="0.8" d="M330 470 L690 470"/>
+    <path fill="none" stroke="#ff8a3a" stroke-width="2" opacity="0.7" d="M370 580 L630 580 M320 620 L680 620"/>
+  </g>
+
+  <!-- Lava rivers -->
+  <g filter="url(#blur3)">
+    <path fill="url(#lava)" opacity="0.9" d="M0 690 C200 676 360 700 500 694 C640 688 800 674 1000 690 L1000 708 C800 694 640 708 500 712 C360 716 200 694 0 708 Z"/>
+  </g>
+  <g filter="url(#blur20)">
+    <ellipse cx="500" cy="700" rx="560" ry="34" fill="#ff7a2a" opacity="0.45"/>
+  </g>
+
+  <!-- Forge smoke, tinted blue above and amber below -->
+  <g filter="url(#blur20)">
+    <ellipse cx="260" cy="630" rx="300" ry="36" fill="#d9a07a" opacity="0.22"/>
+    <ellipse cx="760" cy="640" rx="300" ry="34" fill="#d9a07a" opacity="0.22"/>
+    <ellipse cx="500" cy="740" rx="620" ry="50" fill="#8aa8c8" opacity="0.22"/>
+  </g>
+
+  <!-- Floor -->
+  <path fill="url(#floor)" d="M0 718 C200 712 800 712 1000 718 L1000 1000 L0 1000 Z"/>
+  <g filter="url(#blur8)" fill="#ff9a4a" opacity="0.18"><ellipse cx="500" cy="730" rx="420" ry="18"/></g>
+
+  <!-- Framing pillars, dwarven stone with deco lines -->
+  <g fill="#040406">
+    <path d="M0 1000 L0 0 L96 0 L96 60 L84 70 L84 930 L110 960 L110 1000 Z"/>
+    <path d="M1000 1000 L1000 0 L904 0 L904 60 L916 70 L916 930 L890 960 L890 1000 Z"/>
+  </g>
+  <g fill="none" stroke="#f2c45a" stroke-width="1.5" opacity="0.35">
+    <path d="M70 120 L70 900 M60 140 L60 880"/>
+    <path d="M930 120 L930 900 M940 140 L940 880"/>
+  </g>
+
+  <!-- Confetti -->
+  <g>
+<rect x="356" y="357" width="4.6" height="7.8" fill="#6fd0ff" opacity="0.47" transform="rotate(13 356 357)"/>
+<rect x="506" y="277" width="3.7" height="8.8" fill="#ff7ab8" opacity="0.47" transform="rotate(75 506 277)"/>
+<rect x="554" y="923" width="4.7" height="8.0" fill="#6fd0ff" opacity="0.84" transform="rotate(171 554 923)"/>
+<rect x="128" y="860" width="4.6" height="8.9" fill="#f2c45a" opacity="0.67" transform="rotate(75 128 860)"/>
+<rect x="649" y="323" width="4.1" height="8.7" fill="#6fd0ff" opacity="0.48" transform="rotate(115 649 323)"/>
+<rect x="139" y="396" width="3.9" height="8.9" fill="#6fd0ff" opacity="0.63" transform="rotate(77 139 396)"/>
+<rect x="336" y="814" width="3.9" height="8.5" fill="#bfe9ff" opacity="0.59" transform="rotate(15 336 814)"/>
+<rect x="458" y="682" width="4.3" height="9.8" fill="#6fd0ff" opacity="0.51" transform="rotate(21 458 682)"/>
+<rect x="491" y="278" width="4.7" height="10.4" fill="#6fd0ff" opacity="0.58" transform="rotate(138 491 278)"/>
+<rect x="660" y="672" width="3.2" height="6.5" fill="#6fd0ff" opacity="0.56" transform="rotate(143 660 672)"/>
+<rect x="662" y="296" width="6.0" height="10.1" fill="#f2c45a" opacity="0.56" transform="rotate(116 662 296)"/>
+<rect x="406" y="725" width="4.1" height="9.1" fill="#6fd0ff" opacity="0.65" transform="rotate(169 406 725)"/>
+<rect x="269" y="454" width="5.8" height="8.5" fill="#bfe9ff" opacity="0.52" transform="rotate(72 269 454)"/>
+<rect x="419" y="447" width="5.6" height="7.4" fill="#bfe9ff" opacity="0.62" transform="rotate(147 419 447)"/>
+<rect x="384" y="878" width="3.5" height="7.2" fill="#bfe9ff" opacity="0.54" transform="rotate(27 384 878)"/>
+<rect x="488" y="668" width="3.4" height="8.7" fill="#f2c45a" opacity="0.69" transform="rotate(51 488 668)"/>
+<rect x="351" y="339" width="5.0" height="9.7" fill="#6fd0ff" opacity="0.63" transform="rotate(171 351 339)"/>
+<rect x="804" y="926" width="4.2" height="6.5" fill="#6fd0ff" opacity="0.70" transform="rotate(71 804 926)"/>
+<rect x="141" y="298" width="3.3" height="9.0" fill="#bfe9ff" opacity="0.49" transform="rotate(79 141 298)"/>
+<rect x="555" y="631" width="3.2" height="7.0" fill="#f2c45a" opacity="0.60" transform="rotate(110 555 631)"/>
+<rect x="610" y="928" width="3.4" height="10.2" fill="#6fd0ff" opacity="0.85" transform="rotate(66 610 928)"/>
+<rect x="472" y="594" width="5.2" height="9.7" fill="#6fd0ff" opacity="0.64" transform="rotate(26 472 594)"/>
+<rect x="657" y="617" width="4.6" height="6.7" fill="#bfe9ff" opacity="0.67" transform="rotate(171 657 617)"/>
+<rect x="112" y="625" width="3.8" height="7.8" fill="#6fd0ff" opacity="0.52" transform="rotate(125 112 625)"/>
+<rect x="723" y="628" width="3.7" height="10.1" fill="#6fd0ff" opacity="0.84" transform="rotate(59 723 628)"/>
+<rect x="789" y="822" width="3.7" height="8.6" fill="#ff7ab8" opacity="0.59" transform="rotate(133 789 822)"/>
+<rect x="114" y="270" width="3.6" height="9.0" fill="#f2c45a" opacity="0.59" transform="rotate(85 114 270)"/>
+<rect x="753" y="763" width="4.1" height="7.1" fill="#f2c45a" opacity="0.54" transform="rotate(172 753 763)"/>
+<rect x="251" y="395" width="4.8" height="6.0" fill="#6fd0ff" opacity="0.81" transform="rotate(177 251 395)"/>
+<rect x="372" y="707" width="5.3" height="9.8" fill="#6fd0ff" opacity="0.64" transform="rotate(164 372 707)"/>
+<rect x="236" y="810" width="5.8" height="9.6" fill="#f2c45a" opacity="0.64" transform="rotate(16 236 810)"/>
+<rect x="700" y="310" width="3.4" height="6.8" fill="#bfe9ff" opacity="0.81" transform="rotate(31 700 310)"/>
+<rect x="751" y="354" width="5.0" height="7.8" fill="#6fd0ff" opacity="0.67" transform="rotate(176 751 354)"/>
+<rect x="197" y="260" width="5.8" height="8.2" fill="#6fd0ff" opacity="0.80" transform="rotate(95 197 260)"/>
+<rect x="767" y="400" width="4.5" height="9.8" fill="#f2c45a" opacity="0.58" transform="rotate(38 767 400)"/>
+<rect x="536" y="842" width="4.1" height="8.3" fill="#6fd0ff" opacity="0.68" transform="rotate(164 536 842)"/>
+<rect x="832" y="549" width="3.5" height="8.6" fill="#6fd0ff" opacity="0.80" transform="rotate(24 832 549)"/>
+<rect x="727" y="682" width="4.4" height="9.6" fill="#bfe9ff" opacity="0.67" transform="rotate(31 727 682)"/>
+<rect x="357" y="618" width="5.3" height="10.4" fill="#6fd0ff" opacity="0.47" transform="rotate(87 357 618)"/>
+<rect x="247" y="280" width="4.7" height="9.8" fill="#6fd0ff" opacity="0.81" transform="rotate(91 247 280)"/>
+<rect x="453" y="685" width="3.6" height="7.4" fill="#6fd0ff" opacity="0.65" transform="rotate(109 453 685)"/>
+<rect x="752" y="611" width="5.6" height="10.7" fill="#bfe9ff" opacity="0.55" transform="rotate(126 752 611)"/>
+<rect x="549" y="920" width="3.4" height="8.2" fill="#ff7ab8" opacity="0.48" transform="rotate(25 549 920)"/>
+<rect x="287" y="302" width="5.7" height="6.8" fill="#f2c45a" opacity="0.74" transform="rotate(141 287 302)"/>
+<rect x="631" y="352" width="3.7" height="10.8" fill="#bfe9ff" opacity="0.61" transform="rotate(174 631 352)"/>
+<rect x="490" y="953" width="4.3" height="8.6" fill="#bfe9ff" opacity="0.59" transform="rotate(29 490 953)"/>
+<rect x="251" y="476" width="4.7" height="8.2" fill="#f2c45a" opacity="0.46" transform="rotate(4 251 476)"/>
+<rect x="362" y="693" width="3.3" height="10.6" fill="#6fd0ff" opacity="0.54" transform="rotate(173 362 693)"/>
+<rect x="809" y="310" width="5.3" height="7.4" fill="#f2c45a" opacity="0.50" transform="rotate(7 809 310)"/>
+<rect x="436" y="897" width="4.6" height="8.6" fill="#f2c45a" opacity="0.65" transform="rotate(73 436 897)"/>
+<rect x="358" y="448" width="3.2" height="10.7" fill="#bfe9ff" opacity="0.70" transform="rotate(77 358 448)"/>
+<rect x="747" y="309" width="5.6" height="8.3" fill="#bfe9ff" opacity="0.59" transform="rotate(12 747 309)"/>
+<rect x="544" y="908" width="3.1" height="9.5" fill="#f2c45a" opacity="0.83" transform="rotate(112 544 908)"/>
+<rect x="885" y="436" width="3.9" height="7.5" fill="#bfe9ff" opacity="0.75" transform="rotate(36 885 436)"/>
+<rect x="328" y="605" width="5.4" height="11.0" fill="#bfe9ff" opacity="0.46" transform="rotate(49 328 605)"/>
+<rect x="105" y="609" width="3.7" height="8.2" fill="#bfe9ff" opacity="0.71" transform="rotate(93 105 609)"/>
+<rect x="623" y="716" width="4.2" height="8.5" fill="#6fd0ff" opacity="0.73" transform="rotate(150 623 716)"/>
+<rect x="896" y="493" width="4.0" height="6.3" fill="#bfe9ff" opacity="0.50" transform="rotate(73 896 493)"/>
+<rect x="148" y="776" width="3.2" height="9.3" fill="#f2c45a" opacity="0.60" transform="rotate(78 148 776)"/>
+<rect x="505" y="939" width="3.9" height="8.3" fill="#6fd0ff" opacity="0.51" transform="rotate(44 505 939)"/>
+<rect x="456" y="437" width="4.6" height="7.2" fill="#f2c45a" opacity="0.84" transform="rotate(175 456 437)"/>
+<rect x="344" y="503" width="3.3" height="7.4" fill="#6fd0ff" opacity="0.71" transform="rotate(60 344 503)"/>
+<rect x="294" y="801" width="3.3" height="8.0" fill="#6fd0ff" opacity="0.47" transform="rotate(48 294 801)"/>
+<rect x="108" y="466" width="5.9" height="10.3" fill="#bfe9ff" opacity="0.51" transform="rotate(15 108 466)"/>
+<rect x="822" y="807" width="4.0" height="10.9" fill="#6fd0ff" opacity="0.51" transform="rotate(70 822 807)"/>
+<rect x="684" y="707" width="5.1" height="8.6" fill="#6fd0ff" opacity="0.62" transform="rotate(148 684 707)"/>
+<rect x="665" y="609" width="4.7" height="10.1" fill="#6fd0ff" opacity="0.46" transform="rotate(136 665 609)"/>
+<rect x="653" y="817" width="3.1" height="9.2" fill="#bfe9ff" opacity="0.83" transform="rotate(15 653 817)"/>
+<rect x="399" y="570" width="4.9" height="9.4" fill="#6fd0ff" opacity="0.65" transform="rotate(113 399 570)"/>
+<rect x="93" y="816" width="3.3" height="8.6" fill="#6fd0ff" opacity="0.75" transform="rotate(162 93 816)"/>
+  </g>
+
+  <!-- The party from behind: Voidwalker dancing, Peggy firing the rocket, Sora raising Thunder Ale, Leonty roaring -->
+  <g transform="translate(262 790) scale(1.15)">
+    <ellipse cx="0" cy="-10" rx="110" ry="120" fill="url(#voidglow)"/>
+    <ellipse cx="6" cy="112" rx="40" ry="7" fill="#000" opacity="0.5"/>
+    <path fill="url(#voidbody)" d="M-14 -78 C-6 -86 8 -86 14 -78 C20 -74 22 -66 20 -60
+      C44 -58 62 -46 64 -24 C66 -4 54 14 40 30 C30 44 24 62 24 78 C22 96 12 108 -2 112
+      C10 100 12 88 4 80 C-8 90 -18 100 -30 104 C-18 92 -14 78 -18 64 C-26 48 -46 26 -58 4
+      C-68 -18 -60 -46 -36 -56 C-28 -60 -22 -60 -20 -60 C-22 -66 -20 -74 -14 -78 Z"/>
+    <!-- dancing: right arm thrown up, left arm swinging out -->
+    <path fill="#160f2a" d="M52 -46 C68 -70 78 -100 76 -128 L90 -130 C96 -100 84 -64 62 -30 Z"/>
+    <ellipse cx="84" cy="-136" rx="13" ry="14" fill="#160f2a"/>
+    <path fill="#8a7a5a" d="M72 -112 L92 -110 L90 -98 L70 -100 Z"/>
+    <path fill="#160f2a" d="M-56 -30 C-80 -20 -96 0 -104 20 L-92 28 C-84 10 -70 -2 -48 -10 Z"/>
+    <ellipse cx="-100" cy="30" rx="12" ry="13" fill="#160f2a"/>
+    <path fill="#8a7a5a" d="M-98 6 L-84 16 L-90 26 L-104 16 Z"/>
+    <path fill="none" stroke="#b08cff" stroke-width="2.4" stroke-linecap="round" opacity="0.9"
+      d="M-56 -40 C-46 -56 -30 -60 -20 -60 M20 -60 C40 -58 52 -52 56 -46 C70 -70 78 -100 76 -128 M-14 -78 C-6 -86 8 -86 14 -78"/>
+    <g fill="none" stroke="#7a5cff" stroke-width="1.6" stroke-linecap="round" opacity="0.6">
+      <path d="M-24 70 C-34 80 -40 92 -36 104"/><path d="M14 84 C22 96 20 106 12 114"/><path d="M-6 40 C-10 52 -6 64 0 70"/>
+    </g>
+  </g>
+
+  <!-- Peggy: tiny gnome from behind; big spiky green pigtails high on the head, blue ties, red wand -->
+  <g transform="translate(425 838) scale(1.25)">
+    <ellipse cx="0" cy="62" rx="34" ry="7" fill="#000" opacity="0.6"/>
+    <path fill="#06090a" d="M-20 60 L-18 30 C-26 18 -26 -4 -18 -14 C-10 -20 10 -20 18 -14 C26 -4 26 18 18 30 L20 60 L6 60 L4 36 L-4 36 L-6 60 Z"/>
+    <!-- big gnome ears -->
+    <path fill="#06090a" d="M-16 -28 L-30 -36 L-17 -20 Z M16 -28 L30 -36 L17 -20 Z"/>
+    <!-- back of head: all hair -->
+    <circle cx="0" cy="-30" r="18" fill="#1d5a25"/>
+    <path fill="#2f8a37" d="M-17 -36 C-12 -50 12 -50 17 -36 C10 -42 -10 -42 -17 -36 Z"/>
+    <g fill="none" stroke="#123d18" stroke-width="1.6" stroke-linecap="round">
+      <path d="M0 -48 C-4 -38 -8 -26 -10 -14"/><path d="M0 -48 C2 -36 4 -24 6 -13"/><path d="M-6 -46 C-14 -36 -16 -26 -16 -20"/><path d="M6 -46 C13 -38 16 -28 15 -20"/>
+    </g>
+    <!-- pigtails: high, spiky, flaring out and down -->
+    <g id="pigtail">
+      <path fill="#1f6b2a" d="M11 -44 C14 -68 38 -76 49 -58 C55 -48 55 -30 52 -12 L46 -22 L44 0 L39 -15 L34 4 L31 -14 L26 -2 L26 -22 C24 -32 18 -38 12 -38 Z"/>
+      <g fill="none" stroke="#5fe06a" stroke-width="1.8" stroke-linecap="round">
+        <path d="M16 -54 C24 -70 42 -70 49 -54"/>
+      </g>
+      <g fill="none" stroke="#145020" stroke-width="1.4" stroke-linecap="round">
+        <path d="M18 -48 C30 -56 42 -46 45 -16"/><path d="M20 -44 C30 -46 36 -34 37 -8"/><path d="M24 -56 C38 -62 48 -50 50 -30"/>
+      </g>
+      <path fill="#4a7fd0" d="M9 -46 L16 -49 L18 -39 L11 -36 Z"/>
+    </g>
+    <use href="#pigtail" transform="scale(-1 1)"/>
+    <!-- wand arm raised -->
+    <path stroke="#06090a" stroke-width="7" stroke-linecap="round" d="M18 -6 L40 -22"/>
+    <path stroke="#3a0d0d" stroke-width="4" stroke-linecap="round" d="M40 -22 L50 -42"/>
+    <circle cx="51" cy="-44" r="22" fill="url(#wandglow)"/>
+    <circle cx="51" cy="-44" r="3.5" fill="#ffd0c8"/>
+  </g>
+
+  <!-- Sora: tall Skyborne from behind; short messy copper hair, blue-white tipped side locks, upright ears, raising a Thunder Ale -->
+  <g transform="translate(580 800) scale(1.2)">
+    <ellipse cx="0" cy="102" rx="34" ry="8" fill="#000" opacity="0.6"/>
+    <path fill="#06090a" d="M-16 100 L-12 40 C-22 20 -24 -10 -16 -30 C-8 -40 8 -40 16 -30 C24 -10 22 20 12 40 L16 100 L4 100 L2 52 L-2 52 L-4 100 Z"/>
+    <rect x="-5" y="-40" width="10" height="10" fill="#06090a"/>
+    <path fill="#06090a" d="M-10 -52 L-24 -92 L-6 -46 Z M10 -52 L24 -92 L6 -46 Z"/>
+    <path fill="none" stroke="#e0662e" stroke-width="1" opacity="0.6" d="M-11 -54 L-23 -88 M11 -54 L23 -88"/>
+    <g stroke="#c4562a" stroke-width="1.2" stroke-linecap="round">
+      <path d="M-12 -50 L-42 -55"/><path d="M12 -50 L42 -55"/>
+    </g>
+    <path fill="#a8401a" d="M-14 -46 C-17 -60 -8 -68 0 -68 C9 -68 17 -60 14 -46 C13 -40 9 -36 6 -37 L4 -41 L1 -36 L-2 -41 L-5 -36 L-8 -40 C-11 -40 -13 -42 -14 -46 Z"/>
+    <path fill="#e0662e" d="M-12 -58 C-9 -70 6 -72 12 -60 L8 -62 L9 -56 L4 -62 L2 -57 L-2 -63 L-5 -57 L-7 -62 Z"/>
+    <path fill="#f08a4a" d="M-3 -70 L-8 -76 L1 -70 L6 -77 L5 -68 Z"/>
+    <g fill="none" stroke="#6e2a10" stroke-width="1.1" stroke-linecap="round">
+      <path d="M0 -66 C-3 -58 -5 -50 -6 -42"/><path d="M3 -66 C5 -58 6 -50 6 -42"/><path d="M-6 -62 C-10 -56 -12 -50 -11 -44"/>
+    </g>
+    <path fill="none" stroke="#c4562a" stroke-width="1.6" stroke-linecap="round" d="M-12 -46 C-13 -38 -13 -32 -13 -26 M12 -46 C13 -38 13 -32 13 -26"/>
+    <path fill="none" stroke="#9fd0f0" stroke-width="1.6" stroke-linecap="round" d="M-13 -27 L-13 -19 M13 -27 L13 -19"/>
+    <!-- left arm down, right arm raising the tankard -->
+    <path stroke="#06090a" stroke-width="7" stroke-linecap="round" d="M-15 -22 L-24 20"/>
+    <path stroke="#06090a" stroke-width="7" stroke-linecap="round" fill="none" d="M15 -24 C28 -40 36 -60 40 -84"/>
+    <path fill="#06090a" d="M30 -112 L54 -112 L52 -84 L32 -84 Z"/>
+    <path fill="none" stroke="#06090a" stroke-width="4" d="M54 -106 C64 -106 64 -92 53 -92"/>
+    <path fill="#f3e6c0" d="M28 -114 C30 -124 40 -122 42 -118 C46 -126 56 -122 56 -113 L56 -110 L28 -110 Z"/>
+    <path fill="none" stroke="#f2c45a" stroke-width="1.4" opacity="0.9" d="M31 -108 L31 -86"/>
+    <g fill="#f3e6c0" opacity="0.8"><circle cx="34" cy="-128" r="2"/><circle cx="48" cy="-132" r="1.6"/><circle cx="58" cy="-124" r="1.4"/></g>
+  </g>
+
+  <!-- Leonty: big cat, head thrown up roaring, white-blue rim -->
+  <g transform="translate(705 884) scale(1.15)">
+    <ellipse cx="0" cy="26" rx="60" ry="7" fill="#000" opacity="0.6"/>
+    <path fill="#06090a" d="M-52 22 C-56 0 -40 -14 -10 -16 C8 -18 22 -22 30 -32 C34 -44 40 -54 50 -56 L48 -64 L55 -58 L60 -66 L61 -56
+      L76 -72 L70 -54 L80 -54 L64 -40 C66 -24 60 4 52 10 L50 24 L40 24 L38 12 L-20 12 L-24 24 L-36 24 L-38 12 C-44 16 -48 20 -52 22 Z"/>
+    <path fill="none" stroke="#06090a" stroke-width="6" stroke-linecap="round" d="M-50 10 C-70 0 -74 -20 -60 -30"/>
+    <path fill="none" stroke="#8fc7ff" stroke-width="2" stroke-linejoin="round" d="M-40 -12 C-10 -18 22 -22 30 -32 C34 -44 40 -54 50 -56 M61 -56 L76 -72"/>
+    <circle cx="57" cy="-48" r="2" fill="#bfe6ff"/>
+  </g>
+
+  <!-- Low haze in front of the party's feet -->
+  <g filter="url(#blur20)" fill="#c89a7a">
+    <ellipse cx="500" cy="940" rx="520" ry="40" opacity="0.18"/>
+  </g>
+
+  <!-- Nameplates (WoW style): players blue, pets green -->
+  <g transform="translate(425 722)" font-family="Noto Serif" font-weight="bold" text-anchor="middle">
+    <text x="0" y="0" font-size="15" letter-spacing="0.5" fill="#6fb8ff" stroke="#000" stroke-width="3" stroke-linejoin="round" paint-order="stroke">Peggy Demonrod</text>
+    <rect x="-35.0" y="6" width="70" height="6" rx="1" fill="#000" stroke="#000" stroke-width="2"/>
+    <rect x="-35.0" y="6" width="70" height="6" rx="1" fill="#3bc43b"/>
+  </g>
+  <g transform="translate(572 622)" font-family="Noto Serif" font-weight="bold" text-anchor="middle">
+    <text x="0" y="0" font-size="15" letter-spacing="0.5" fill="#6fb8ff" stroke="#000" stroke-width="3" stroke-linejoin="round" paint-order="stroke">Sora Mortis</text>
+    <rect x="-35.0" y="6" width="70" height="6" rx="1" fill="#000" stroke="#000" stroke-width="2"/>
+    <rect x="-35.0" y="6" width="70" height="6" rx="1" fill="#3bc43b"/>
+  </g>
+  <g transform="translate(718 806)" font-family="Noto Serif" font-weight="bold" text-anchor="middle">
+    <text x="0" y="0" font-size="15" letter-spacing="0.5" fill="#7fe07f" stroke="#000" stroke-width="3" stroke-linejoin="round" paint-order="stroke">Leonty</text>
+    <rect x="-25.0" y="6" width="50" height="6" rx="1" fill="#000" stroke="#000" stroke-width="2"/>
+    <rect x="-25.0" y="6" width="50" height="6" rx="1" fill="#3bc43b"/>
+  </g>
+
+  <!-- Grain + vignette -->
+  <rect width="1000" height="1000" filter="url(#grain)"/>
+  <rect width="1000" height="1000" fill="url(#vignette)"/>
+
+  <!-- Series frame + type -->
+  <rect x="28" y="28" width="944" height="944" fill="none" stroke="#d8c48a" stroke-opacity="0.55" stroke-width="2"/>
+  <text x="500" y="84" text-anchor="middle" font-family="Noto Serif" font-size="18" letter-spacing="7" fill="#d8c48a" fill-opacity="0.85">WOW FOREVER · CHAPTER VII</text>
+  <text x="500" y="152" text-anchor="middle" font-family="Noto Serif" font-weight="bold" font-size="56" letter-spacing="4" fill="#efe6c8">HAPPY BIRTHDAY,</text>
+  <text x="500" y="210" text-anchor="middle" font-family="Noto Serif" font-weight="bold" font-size="48" letter-spacing="14" fill="#efe6c8">PEGGY</text>
+  <path d="M440 228 L560 228" stroke="#6fd0ff" stroke-width="2" opacity="0.85"/>
+</svg>
