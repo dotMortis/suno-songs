@@ -53,7 +53,7 @@ Done when: every section of the map is written.
 
 Run every check and fix before showing anything:
 
-1. **Balance:** for each present character, point to her verse, her decisive line and her chorus line, and count her actual words per section (`wc -w`). Each one holds at least two-thirds of the leader's airtime (step 2); if not, rework the map, not just the lines. Also check who *tells* each character's story: her own beats belong in her own sections, not in another character's verse.
+1. **Balance:** for each present character, point to her verse, her decisive line and her chorus line, and count her actual words per section (`wc -w`). Each one holds at least two-thirds of the leader's airtime (step 2); if not, rework the map, not just the lines. Also check who *tells* each character's story: her own beats belong in her own sections, not in another character's verse. Since one voice sings everything, the *words* must say who is speaking: each character's sections use her own I-voice, things only she has (her pet, her race, her class, her profession), and name the other one at least once; the chorus names every present character. Shared journeys get "we" lines in both voices. (Song 02 feedback: "everything sounded like Peggy", and a profession of one sounded like the whole party's.)
 2. **Length:** measure the lyrics block (`wc -m`): 1,800–2,200 chars is the target, 3,000 the hard stop.
 3. **Lines:** read each section aloud in its delivery. Lines in the same position stay within ±2 syllables; whisper lines are short; chorus lines end on open vowels.
 4. **Headers:** each one has a delivery and an arrangement cue, 2–4 short cues, nothing that could be sung. Words like "distorted", "gravelly", "raspy", "lo-fi" stay away from vocal cues.
@@ -79,7 +79,7 @@ Done when: Styles is under 450 characters, Exclude has at most 5 items, and ever
 
 ## 6. Deliver
 
-Write `songs/NN-slug/song.md` in the format of `songs/05-three-against-the-light/song.md`: title, the run story, lyrics in a code block, Styles, Exclude Styles, More Options. Add a short **Generation plan**: model v6 with **Max Mode on from the first generation** (the user's standing choice: most songs land in one shot), then Replace Section for weak parts, Remaster → Subtle if vocals are crunchy, or a Max Mode Cover at Audio Influence 85% of a good take that needs polish. When generating through the Suno MCP, pass `max_mode: true` on the first call; this standing instruction counts as the user asking for Max Mode.
+Write `songs/NN-slug/song.md` in the format of `songs/05-three-against-the-light/song.md`: title, the run story, lyrics in a code block, Styles, Exclude Styles, More Options. Add a short **Generation plan**: model v6 with **Max Mode on from the first generation** (the user's standing choice: most songs land in one shot), never Replace Section (the user finds it bad): weak parts get new lyrics or headers and a new Cover of the best take; Remaster → Subtle if vocals are crunchy, or a Max Mode Cover at Audio Influence 85% of a good take that needs polish. When generating through the Suno MCP, pass `max_mode: true` on the first call; this standing instruction counts as the user asking for Max Mode.
 
 Show the same content in chat, followed by the balance check from step 4 in one line per character, with her word count.
 
