@@ -9,6 +9,7 @@ Songs generated with Suno about our three-player party in **World of Warcraft: F
 - `characters/`: one file per party member: who they are, current level, look, armory link, abilities, lyric hooks. **Read all three before writing any lyrics.**
 - `reference/suno.md`: Suno rules: field limits, Styles, lyric marks, line lengths, settings, generating and fixing. Sources in `reference/research/`.
 - `reference/wow-forever.md`: facts about the realm and the Skyborne race.
+- `playlist/`: the playlist cover (`cover.png`), epic anime key visual in the series look. Edit `cover.tpl.svg`, then `python3 build.py cover.tpl.svg cover.svg` (pulls the boss shapes from songs 04–06) and render.
 - `songs/NN-slug/`: one folder per song: `song.md` (paste-ready), `research.md` (lore facts), `sound.md` (genre options, if researched), `feedback.md` (what the user said after listening), `cover.svg` + `cover.png` (the cover).
 
 ## Workflow for a new song
