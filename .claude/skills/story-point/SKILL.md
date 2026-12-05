@@ -122,4 +122,4 @@ Done when: the section is in `STORY.md`, every character has a decisive moment, 
 
 ## 5. Hand over
 
-Show the user the new section and the sound options (if any), and ask them to pick a sound and fill the open points. Fold their answers into `STORY.md`.
+Show the user the new section and the sound options (if any), each with its example links from `sound.md` so they can listen before choosing. Ask them to pick a sound and fill the open points. Fold their answers into `STORY.md`.
