@@ -28,7 +28,7 @@ Then build the **section map**, a table with one row per section: section, who l
 
 - **One lead voice, three deliveries.** The whole party is one female lead; characters differ by delivery, not pitch. Each character's delivery tag is in her file. A section has one delivery; switch only at section breaks, with a `[Break]` or instrumental bar before a big switch.
 - **The arrangement follows the delivery**: sparse and hard under Peggy, quiet and bare under Sora, full band under Soulmayhem.
-- **Equal spotlight.** Every *present* character gets her own verse, one decisive moment where her ability wins the fight, and a line in the chorus. An absent character appears only as the chapter's spotlight note says.
+- **Equal spotlight.** Every *present* character gets her own verse, one decisive moment where her ability wins the fight, and a line in the chorus. An absent character appears only as the chapter's spotlight note says, and only as she is now: no line may promise or hint at her return unless the user confirmed it.
 - **Every verse adds a new fact or consequence**, usually one boss or beat per verse. A verse that retells the last one sounds like it.
 - **Length budget:** under ~3:30, so about 2–4 short verses, one 4-line chorus repeated word for word, one bridge or breakdown. If the beats don't fit, merge beats into one verse, or plan part one plus an Extend (`reference/suno.md`, "Song length"), and say so.
 - A singing villain gets one short section with a male voice described by mood ("deep, slow, menacing"), and Vocal Gender stays unset.

@@ -12,7 +12,7 @@ Folder numbers under `songs/` match this story order.
 | 2 | Deadmines, part 1: the way in | [The Brotherhood Laughed (DM Part 1)](https://suno.com/song/c12c4e7c-0b0f-46b6-8f66-833dca071376) | 18 | ✅ done | `songs/02-the-brotherhood-laughed/` |
 | 3 | Deadmines, part 2: the bosses | [Heave Ho, VanCleef (DM Part 2)](https://suno.com/song/64fb8043-1997-4810-9bd1-49c8798da2df) | 18 | ✅ done | `songs/03-heave-ho-vancleef/` |
 | 4 | Deadmines, part 3: the way out | [Three Against the Light (DM Part 3)](https://suno.com/song/4b83ba00-0d62-4a9d-8d50-333ea546180c) | 19 | ✅ done | `songs/04-three-against-the-light/` |
-| 5 | Hunted in Duskwood | – | 19 → 20 | 📝 planned | `songs/05-hunted-in-duskwood/` |
+| 5 | Hunted in Duskwood | [Hunted Down the Raven Road](https://suno.com/s/FA3HksI7WdDEImnW) | 19 → 20 | ✅ done | `songs/05-hunted-in-duskwood/` |
 
 ---
 
@@ -40,7 +40,11 @@ The boss run: down under the Moonbrook barn, with Peggy's Voidwalker as the tank
 
 The druid and the rogue are gone; only the three are left. Cookie on the Juggernaut, the secret exit to the hilltop above Moonbrook with VanCleef's head in the bag, and then an ambush by a Forsaken Horde paladin in the Dagger Hills. Soulmayhem outlasts his heals, Sora controls him with Concussive Shot and Wing Clip and calls the moment, and Peggy finishes him with Fear and Drain Soul.
 
-## 5. Hunted in Duskwood *(planned)*
+## 5. Hunted in Duskwood
+
+**Song:** Hunted Down the Raven Road · horror synthwave, 116 BPM, with a male Stitches bridge · 3:27 · level 19 → 20
+
+Peggy and Sora alone in Duskwood: spiders on the Raven Hill road, Stitches out of the fog (Peggy's Fear fails, a Night Watch guard dies buying them seconds), Sora's line breaks his sight, water at the Raven Hill well, Rabies wolves on the way back, level 20 in Darkshire. "We'll be back, stronger, you'll see."
 
 **Content:** Duskwood (classic zone): Darkshire, the Raven Hill road, Stitches · **Level:** Peggy 19 → 20, Sora 19 → 20 (Soulmayhem absent) · **Folder:** `songs/05-hunted-in-duskwood/` · **Mood:** dark, tense horror chase → exhausted relief → defiant "we'll be back" · **POV:** the party (Peggy and Sora), plus one short verse or bridge from Stitches as the hunter in the fog · **Language:** English
 
@@ -58,7 +62,7 @@ The druid and the rogue are gone; only the three are left. Cookie on the Juggern
 **Spotlight**
 - Peggy: Fear scatters the spider pack while Sora's shots keep the runners off them. Against Stitches her Fear simply fails, the one thing she can't make run. Her rare smile does *not* come this time; her hate is saved for the return.
 - Sora: Concussive Shot and Wing Clip keep the spiders off them on the run. She sees the shape in the fog first and calls the run ("Don't fight. Run. Now."). She also chooses the line that breaks his sight, so the "luck" was half her call. Leonty bounds ahead through the dark.
-- Soulmayhem: absent. She appears only as a missing presence ("no light behind us tonight"). The soaring delivery is saved for the final "we'll be back" chorus, which points to the three of them together again.
+- Soulmayhem: absent. She appears only as a missing presence ("no light behind us tonight"). The soaring delivery is saved for the final "we'll be back" chorus. Nothing about her return is known, so no line promises it.
 
 **Area flavour:** the Night Watch guards Stitches kills on his walk (two groups, by Vul'Gol and the Rotting Orchard); Abercrombie, the mad alchemist who built Stitches as a "gift" for Darkshire; Mayor Ello's "I fear a doom already lumbers toward our town..."; Raven Hill's well and its jumpy ex-Defias Jitters; Forever's "black fog" and the dead watchman's torch that goes out in a fight.
 
@@ -70,4 +74,4 @@ The druid and the rogue are gone; only the three are left. Cookie on the Juggern
 
 ## Planned chapters
 
-Chapter 5 (*Hunted in Duskwood*) is planned above. Add more with `/story-point`; a planned chapter gets status `📝 planned` in the table and becomes `✅ done` once its song is accepted.
+No chapters planned right now. Add more with `/story-point`; a planned chapter gets status `📝 planned` in the table and becomes `✅ done` once its song is accepted.
