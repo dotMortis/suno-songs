@@ -5,9 +5,9 @@ Songs generated with Suno about our three-player party in **World of Warcraft: F
 ## Layout
 
 - `STORY.md`: the adventure in chronological order: finished songs (with Suno links) and planned chapters. Check it before a new song (where are we in the story?) and update it after a song is accepted.
-- `.claude/skills/`: `story-point` (plan a new chapter), `lore-research`, `genre-research`.
+- `.claude/skills/`: `story-point` (plan a new chapter), `lore-research`, `genre-research`, `write-song` (lyrics, Styles, settings).
 - `characters/`: one file per party member: who they are, current level, abilities, lyric hooks. **Read all three before writing any lyrics.**
-- `reference/suno.md`: Suno format, tags, field limits, More Options settings. Read before writing the paste-ready output.
+- `reference/suno.md`: Suno rules: field limits, Styles, lyric marks, line lengths, settings, generating and fixing. Sources in `reference/research/`.
 - `reference/wow-forever.md`: facts about the realm and the Skyborne race.
 - `songs/NN-slug/`: one folder per song: `song.md` (paste-ready), `research.md` (lore facts), `sound.md` (genre options, if researched), `feedback.md` (what the user said after listening).
 
@@ -25,23 +25,12 @@ Check the chapter folder. If `research.md` is missing, run the `lore-research` s
 
 Done when: every boss has at least one mechanic + one quote or vivid detail.
 
-### 3. Write
+### 3. Write and deliver
 
-- First a short **run story** (one bullet per boss), then lyrics.
-- **Equal spotlight is the rule.** Every character gets: their own verse, at least one *decisive* boss moment where their skill wins the fight, and a line in the chorus. Check the balance before you show anything. (Song 03 feedback: Sora was too much in the background.)
-- Only use abilities the character actually has at their current level (see character file). Weave in real boss yells.
-- Use the character traits from `characters/*.md`, not generic class tropes.
-- **One lead voice, three deliveries.** The whole party is sung by one female lead; the characters differ by *emphasis*, not by pitch or timbre (Suno follows mood/delivery words far better than "high/low voice" words, and separate voices kept blending anyway). Delivery row in `characters/*.md`: Peggy = aggressive, cold rap; Sora = soft, whispered, calm; Soulmayhem = confident, soaring, triumphant. Copy each tag exactly, switch delivery only at section breaks, and let the arrangement follow it (sparse/hard under Peggy, quiet under Sora, full band under Soulmayhem). One hook for all three together. (Song 02 feedback; changed Dec 2026 at the user's request.)
-- Styles: `female lead vocals, dynamic emotional delivery, aggressive rap verses, soft whispered verses, soaring anthemic chorus, clear upfront vocals` plus the genre. More Options: Vocal Gender **Female** (unset if a male villain sings), Weirdness ≤ 35%. `reference/distinct-voices.md` has background and the multi-voice options in case the user wants them later.
-- Avoid "distorted"/"gravelly" near vocal tags; see "Vocal clarity" in `reference/suno.md`.
-- Random group members (e.g. a druid tank or rogue) stay nameless side characters unless the user names them.
+Run the `write-song` skill. It holds the song-writing rules: one lead voice with three deliveries, equal spotlight, line lengths, Styles, settings, and the `song.md` format.
 
-Done when: the balance check passes and the lyrics fit the limits in `reference/suno.md`.
+Done when: `songs/NN-slug/song.md` exists and the user has the paste-ready text.
 
-### 4. Deliver
+### 4. After listening
 
-Write `songs/NN-slug/song.md` in the format of `songs/03-heave-ho-vancleef/song.md`: title, story, lyrics in a code block, Styles, Exclude Styles, More Options values. Show the same content to the user in chat. Proofread the lyrics for typos before you hand them over, because the user pastes them as-is.
-
-### 5. After listening
-
-Record the user's feedback in `songs/NN-slug/feedback.md`. Fold lasting lessons into this file or into the character files so the next song benefits.
+Record the user's feedback in `songs/NN-slug/feedback.md`. Fold lasting lessons into the `write-song` skill, `reference/suno.md` or the character files so the next song benefits.

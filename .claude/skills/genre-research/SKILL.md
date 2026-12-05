@@ -11,7 +11,7 @@ Suggest a sound for one chapter that fits its story and still works with the par
 
 ## 1. Read first
 
-`reference/suno.md`, the "Write" step in `CLAUDE.md` (vocal rules), and the Styles of earlier songs in `songs/*/song.md` and `songs/*/feedback.md`, to see what the user already liked or rejected.
+`reference/suno.md`, steps 2 and 5 of the `write-song` skill (deliveries and the Styles format), and the Styles of earlier songs in `songs/*/song.md` and `songs/*/feedback.md`, to see what the user already liked or rejected.
 
 ## 2. Research
 
@@ -25,7 +25,7 @@ Save to `songs/NN-slug/sound.md`. For each option:
 
 - **Name** and one line on why it fits the story (and the arc, if multi-part).
 - **Ingredients**: tempo, meter, instruments, production, structure ideas (intro, breakdown, key change).
-- **Styles**: a paste-ready Suno Styles string in a code block, 10–15 tags, under 1,000 characters, artist names translated into descriptors, plus the vocal tags from `CLAUDE.md`.
+- **Styles**: a paste-ready Suno Styles string in a code block, in the sentence format of `write-song` step 5 (250–450 characters, artist names translated into descriptors).
 - **Exclude Styles**: paste-ready, including the vocal-clarity excludes from `reference/suno.md`.
 - **Risk**: what might go wrong in Suno (e.g. dense mix muddies vocals) and the fix.
 

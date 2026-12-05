@@ -116,7 +116,7 @@ Add the chapter to `STORY.md`: a table row with status `📝 planned` and the fo
 **Open:** <open questions, or "none">
 ```
 
-Build the beats from the user's real moments first, then from research. Every character gets a decisive moment that fits her abilities at that level (the spotlight rule in `CLAUDE.md`), unless the user asked for a different spotlight.
+Build the beats from the user's real moments first, then from research. Every character gets a decisive moment that fits her abilities at that level (the spotlight rule in the `write-song` skill), unless the user asked for a different spotlight.
 
 Done when: the section is in `STORY.md`, every character has a decisive moment, and every *open* question is listed.
 

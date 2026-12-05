@@ -87,4 +87,4 @@ distorted vocals, muffled vocals, vocal fry, lo-fi, sea shanty, accordion, fiddl
 - Vocal Gender: **leave unset** (the Stitches section is male; the section tags assign voices, as in song 04). If Stitches comes out female, try one take with Vocal Gender Female and the villain lines as a spoken/whispered male part, or drop him to a short spoken line.
 - Weirdness: 30–35%. Style Influence: 80% (82% for A).
 - Max Mode: Off for tests, On for the final take (helps the quiet-to-chase switches).
-- Duration Auto, Variety Normal, Personalize Off.
+- Duration Auto, Variety 0, My Taste Off (see `reference/suno.md`).
