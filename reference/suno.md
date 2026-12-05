@@ -96,7 +96,7 @@ First cut about a third of the syllables or split lines at breath points. Then c
 | Exclude Styles | sounds to avoid | per song, 3–5 nouns |
 | Vocal Gender | a hint for the lead | **Female**; unset if a male villain sings |
 | Duration | Auto / custom length | Auto; longer if lyrics rush |
-| Max Mode | more compute (extra credits); officially for songs > 2 min and for keeping vocals consistent | Off for tests, **On for the final take** |
+| Max Mode | more compute (extra credits); officially for songs > 2 min and for keeping vocals consistent | **On from the first generation** (user's standing choice, Dec 2026: our lyrics are usually a one-shot). If a take needs polishing anyway, a Max Mode Cover at Audio Influence 85% keeps it |
 | Weirdness | Safe ↔ Chaos, 50% = Suno's normal | **≤ 35%** (clarity over surprise) |
 | Style Influence | Loose ↔ Strong adherence to Styles | **75–80%**, ~85% if the genre drifts |
 | Variety | lets Suno **rewrite your Styles** before generating | **0**: anything higher overrides our tuned Styles |

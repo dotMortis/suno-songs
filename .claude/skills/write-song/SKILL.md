@@ -79,7 +79,7 @@ Done when: Styles is under 450 characters, Exclude has at most 5 items, and ever
 
 ## 6. Deliver
 
-Write `songs/NN-slug/song.md` in the format of `songs/05-three-against-the-light/song.md`: title, the run story, lyrics in a code block, Styles, Exclude Styles, More Options. Add a short **Generation plan**: model v6 (v6-mini for a cheap structure draft), 4–6 takes, then Replace Section for weak parts, Remaster → Subtle if vocals are crunchy, Max Mode for the final take.
+Write `songs/NN-slug/song.md` in the format of `songs/05-three-against-the-light/song.md`: title, the run story, lyrics in a code block, Styles, Exclude Styles, More Options. Add a short **Generation plan**: model v6 with **Max Mode on from the first generation** (the user's standing choice: most songs land in one shot), then Replace Section for weak parts, Remaster → Subtle if vocals are crunchy, or a Max Mode Cover at Audio Influence 85% of a good take that needs polish. When generating through the Suno MCP, pass `max_mode: true` on the first call; this standing instruction counts as the user asking for Max Mode.
 
 Show the same content in chat, followed by the balance check from step 4 in one line per character.
 
