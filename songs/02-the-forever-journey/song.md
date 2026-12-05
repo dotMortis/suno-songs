@@ -84,6 +84,7 @@ Durgen shouts, and for once I'm the one on the run
 A few steps scared, then I'm back with a sneer [tch]
 NOBODY SCARES ME. NOT YOU. NOT HERE.
 Head in the bag and the treaty for the king
+Magni says thanks. I don't feel a thing. [tch]
 
 [Final Chorus: soft whispered vocals, warm, full band, hand claps]
 One more fire before we go
