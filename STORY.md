@@ -15,6 +15,7 @@ Folder numbers under `songs/` match this story order.
 | 5 | Deadmines, part 3: the way out | [Three Against the Light (DM Part 3)](https://suno.com/song/4b83ba00-0d62-4a9d-8d50-333ea546180c) | 19 | ✅ done | `songs/05-three-against-the-light/` |
 | 6 | Hunted in Duskwood | [Hunted Down the Raven Road](https://suno.com/song/21c6a7cf-d421-4d0e-8736-b64fac531ce5) | 19 → 20 | ✅ done | `songs/06-hunted-in-duskwood/` |
 | 7 | Peggy's birthday | [Happy Birthday, Peggy](https://suno.com/song/1ac22bdb-2c31-4bc9-bcf4-e2d9f3bea78b) | 20 | ✅ done | `songs/07-she-wont-smile/` |
+| 8 | Path to Submissive | – | 20 | 📝 planned | `songs/08-path-to-submissive/` |
 
 ---
 
@@ -111,6 +112,34 @@ Peggy and Sora alone in Duskwood: spiders on the Raven Hill road, Stitches out o
 **Content:** Ironforge: the Stonefire Tavern and the Great Forge, on Peggy's birthday (5 Dec), on the way to her level-20 demon quests · **Level:** Peggy 20, Sora 20 (Soulmayhem absent) · **Folder:** `songs/07-she-wont-smile/` · **Mood:** a party: Peggy grumbles, then breaks and celebrates · **POV:** Sora throws the party, Peggy answers · **Language:** English
 
 Sora throws Peggy a birthday party in the Stonefire Tavern: Thunder Ale for everyone, Leonty roaring on the table. Peggy hates birthdays, but burns her whole hoard of mats crafting Blue Fireworks anyway, and Sora's gift (Heavy Leather from her skinning bag) goes into them. Blue booms across the Great Forge, a sky inside the stone for the sky-born elf. Then Peggy breaks: "Fine! FINE!" She dances on the bar, the Voidwalker hits the dance floor. "She smiled!" "I did not!" Then she ends the party: Incubus quest, right now. Why? "Reasons. Have you SEEN him?"
+
+---
+
+## 8. Path to Submissive *(planned)*
+
+**Content:** the Alliance warlock Succubus + Incubus quests (Devourer of Souls, Heartswood, What Is Love?, The Binding): Stormwind → boat chaos → Auberdine → Ashenvale → the Barrens (Takar the Seer) → Ratchet + Azshara → Astranaar → Stormwind · **Level:** Peggy 20, Sora 20 (Soulmayhem absent) · **Folder:** `songs/08-path-to-submissive/` · **Mood:** funny road-trip chaos → dark, seductive, triumphant ritual · **POV:** the party (Peggy and Sora); the Succubus and Incubus get a voice in the ritual · **Language:** English
+
+**Story**
+- Straight from the birthday outro ("Incubus quest. Right now."): Gakin the Darkbinder, in the crypt under the Slaughtered Lamb: "A sayaad is a devourer of souls, dominator of wills, and tempter of hearts." Go find Takar in the Barrens.
+- The boat chaos: Stormwind → Auberdine → Stormwind → Auberdine → Menethil → Southshore (the boat went the wrong way) → Stormwind → Auberdine. Two clueless navigators, and nobody admits whose fault it was.
+- On foot from Auberdine through Ashenvale toward the Barrens. Right below Raynewood Retreat, a level-60 Undead Shadow Priest drops on them: Peggy's Fear breaks (Will of the Forsaken), Sora's Cheetah gets dazed, both dead. Pathetic. No revenge.
+- Takar the Seer, a lone human warlock in a tent at Bramblescar beside the Horde's Camp Taurajo, gives both quests at once: Heartswood for the Succubus, What Is Love? for the Incubus.
+- Back to Ashenvale, but smart this time: they run to Ratchet and into Azshara for the flight paths first, then fly Talrendis Point → Astranaar.
+- The tree: the Heartswood at the Ruins of Ordil'Aran, where the lovers Anathera and Latherion fell together in the War of the Ancients; a tree of undying love used as demon bait. Dark Strand cultists guard it.
+- The statue (user-confirmed): the Wooden Figurine north of Maestra's Post: a torch from the campfire, the archaeologists' cart in flames, upstairs while they put it out. "The incubus will be drawn to it like a fly to honey."
+- Back to Stormwind, the crypt, the purple circle: The Binding, twice. Peggy beats each demon into submission ("...your will remains unbroken"), and the Succubus and the Incubus are hers.
+
+**Spotlight** (equal, teamwork: both are equally lost)
+- Peggy: the arsonist: she lights the cart and steals the figurine while the diggers panic, Rain of Fire on the cultists at the Heartswood, and she wins both Bindings alone on the circle. Have you SEEN him? Yes. Now she has.
+- Sora: Aspect of the Cheetah carries them across the Barrens, to Ratchet and Azshara and back; Freezing Trap locks a Dark Strand cultist solid while Peggy rips the root from the Heartswood. Leonty pounces on the rest.
+- Together: the boat maze and the flight-path detour are shared shame and a shared win; neither of them knows the way, and they get there anyway.
+- Soulmayhem: absent, not mentioned.
+
+**Area flavour:** Takar lives alone among the Horde, and Gakin wishes he'd "move back to civilization"; Gakin: "Sometimes I wonder if Surena was not a succubus in disguise..."; Forever's new Stormwind ↔ Auberdine boat and the Menethil boat that stops at Southshore first; Ratchet, the Steamwheedle goblins' neutral haven with its gallows; Talrendis Point, "the last (and only) defense of the Alliance at Ashenvale's doorstep". At level 20 the new demon only knows Lash of Pain (Seduction comes at 26), so the whip, not the charm.
+
+**Sound:** A, dark minimal trap-pop with a beat switch into a slow sultry ritual, 104 BPM (see `sound.md`).
+
+**Open:** none
 
 ---
 
