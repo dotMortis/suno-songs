@@ -1,0 +1,297 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000">
+  <!-- Series: WoW Forever party covers. Accent: dark drift phonk, the Binding in the crypt under the Slaughtered Lamb. -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#05030a"/>
+      <stop offset="0.45" stop-color="#160a24"/>
+      <stop offset="0.68" stop-color="#2a0f36"/>
+      <stop offset="1" stop-color="#060309"/>
+    </linearGradient>
+    <radialGradient id="portal" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff5fd0" stop-opacity="0.75"/>
+      <stop offset="0.45" stop-color="#a23cff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#5a1aa0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="eyeglow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffd0f4"/>
+      <stop offset="1" stop-color="#ff3fc8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="wandglow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff5a4a"/>
+      <stop offset="1" stop-color="#ff2a2a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="flame" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffd9a0"/>
+      <stop offset="0.4" stop-color="#ff8a4a" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#ff5a2a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1c0d26"/>
+      <stop offset="1" stop-color="#050307"/>
+    </linearGradient>
+    <filter id="blur3" filterUnits="userSpaceOnUse" x="-300" y="-300" width="1600" height="1600" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="3"/></filter>
+    <filter id="blur8" filterUnits="userSpaceOnUse" x="-300" y="-300" width="1600" height="1600" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="8"/></filter>
+    <filter id="blur20" filterUnits="userSpaceOnUse" x="-300" y="-300" width="1600" height="1600" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="20"/></filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="8" result="n"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.08"/></feComponentTransfer>
+    </filter>
+    <radialGradient id="vignette" cx="0.5" cy="0.45" r="0.75">
+      <stop offset="0.55" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0.75"/>
+    </radialGradient>
+    <linearGradient id="fadeDown" gradientUnits="userSpaceOnUse" x1="0" y1="560" x2="0" y2="680">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#000"/>
+    </linearGradient>
+    <mask id="sink" maskUnits="userSpaceOnUse" x="0" y="0" width="1000" height="1000"><rect width="1000" height="1000" fill="url(#fadeDown)"/></mask>
+    <radialGradient id="voidglow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8a5cff" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#8a5cff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="voidbody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1a1230"/>
+      <stop offset="0.7" stop-color="#120c22"/>
+      <stop offset="1" stop-color="#2a1c55" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Crypt wall -->
+  <rect width="1000" height="1000" fill="url(#sky)"/>
+  <!-- stone blocks, faint -->
+  <g stroke="#2a1838" stroke-width="2" fill="none" opacity="0.7">
+    <path d="M0 300 L1000 300 M0 380 L1000 380 M0 460 L1000 460 M0 540 L1000 540"/>
+    <path d="M120 300 L120 380 M260 380 L260 460 M90 460 L90 540 M200 540 L200 620 M880 300 L880 380 M740 380 L740 460 M910 460 L910 540 M800 540 L800 620"/>
+  </g>
+  <!-- portal glow behind the demons -->
+  <ellipse cx="500" cy="470" rx="400" ry="250" fill="url(#portal)"/>
+  <!-- pointed crypt arch around the glow -->
+  <path fill="none" stroke="#3a2050" stroke-width="22" d="M240 640 L240 400 C240 320 360 250 500 236 C640 250 760 320 760 400 L760 640"/>
+  <path fill="none" stroke="#c26bff" stroke-width="2" opacity="0.35" d="M252 640 L252 402 C252 330 366 262 500 248 C634 262 748 330 748 402 L748 640"/>
+
+  <!-- The Incubus: broader, behind, arms crossed, ram horns -->
+  <g mask="url(#sink)"><g transform="translate(618 660) scale(1.12)">
+    <!-- wings -->
+    <path fill="#0c0612" d="M30 -250 C90 -320 170 -330 215 -288 L195 -270 L210 -240 L178 -236 L186 -205 L150 -212 L142 -186 C110 -214 70 -224 30 -214 Z"/>
+    <path fill="#0c0612" d="M-30 -250 C-70 -300 -120 -318 -160 -296 L-146 -276 L-156 -250 L-130 -246 L-136 -222 L-108 -224 C-80 -228 -54 -224 -30 -214 Z"/>
+    <path fill="none" stroke="#ff5fd0" stroke-width="2" opacity="0.6" d="M30 -250 C90 -320 170 -330 215 -288 M-30 -250 C-70 -300 -120 -318 -160 -296"/>
+    <!-- body -->
+    <path fill="#0c0612" d="M-9 -278 L9 -278 L11 -268 C32 -266 50 -258 52 -244 C50 -222 36 -204 28 -184 C30 -160 36 -130 30 -90 L24 0 L8 0 L6 -80 L0 -120 L-6 -80 L-8 0 L-24 0 L-30 -90 C-36 -130 -30 -160 -28 -184 C-36 -204 -50 -222 -52 -244 C-50 -258 -32 -266 -11 -268 Z"/>
+    <ellipse cx="0" cy="-296" rx="17" ry="21" fill="#0c0612"/>
+    <!-- crossed arms -->
+    <path fill="#0c0612" d="M-54 -242 C-62 -220 -56 -204 -40 -200 L40 -212 C50 -214 56 -230 52 -244 C40 -226 10 -222 -30 -214 C-40 -220 -46 -230 -54 -242 Z"/>
+    <!-- ram horns -->
+    <path fill="#0c0612" d="M-10 -310 C-26 -334 -52 -336 -60 -318 C-64 -304 -54 -292 -44 -296 C-50 -304 -48 -318 -36 -318 C-26 -316 -18 -308 -14 -300 Z"/>
+    <path fill="#0c0612" d="M10 -310 C26 -334 52 -336 60 -318 C64 -304 54 -292 44 -296 C50 -304 48 -318 36 -318 C26 -316 18 -308 14 -300 Z"/>
+    <!-- rim light -->
+    <path fill="none" stroke="#ff5fd0" stroke-width="1.8" opacity="0.7" d="M-52 -244 C-50 -258 -32 -266 -11 -268 M11 -268 C32 -266 50 -258 52 -244 M-17 -300 C-16 -312 -8 -317 0 -317 C8 -317 16 -312 17 -300 M-60 -318 C-52 -336 -26 -334 -10 -310 M60 -318 C52 -336 26 -334 10 -310"/>
+    <circle cx="-7" cy="-296" r="11" fill="url(#eyeglow)"/>
+    <circle cx="7" cy="-296" r="11" fill="url(#eyeglow)"/>
+    <circle cx="-7" cy="-296" r="2.4" fill="#ffe6fa"/>
+    <circle cx="7" cy="-296" r="2.4" fill="#ffe6fa"/>
+  </g></g>
+
+  <!-- The Succubus: front, bat wings, horns, whip cracking -->
+  <g mask="url(#sink)"><g transform="translate(410 660)">
+    <!-- wings -->
+    <path fill="#08040c" d="M-18 -248 C-80 -320 -160 -338 -212 -298 L-190 -280 L-204 -250 L-172 -244 L-180 -212 L-144 -218 L-136 -190 C-104 -220 -62 -230 -18 -220 Z"/>
+    <path fill="#08040c" d="M18 -248 C60 -300 110 -316 150 -296 L136 -278 L146 -254 L120 -250 L126 -226 L98 -228 C70 -230 44 -226 18 -220 Z"/>
+    <path fill="none" stroke="#ff5fd0" stroke-width="2.2" opacity="0.75" d="M-18 -248 C-80 -320 -160 -338 -212 -298 M18 -248 C60 -300 110 -316 150 -296"/>
+    <!-- tail -->
+    <path fill="none" stroke="#08040c" stroke-width="5" stroke-linecap="round" d="M-4 -140 C-40 -110 -70 -80 -60 -40"/>
+    <path fill="#08040c" d="M-60 -48 L-72 -30 L-60 -22 L-50 -32 Z"/>
+    <!-- long hair falling down the back, to one side -->
+    <path fill="#08040c" d="M-16 -296 C-24 -270 -30 -240 -26 -206 L-12 -220 L-10 -260 Z"/>
+    <!-- body -->
+    <path fill="#08040c" d="M-6 -276 L6 -276 L8 -266 C22 -264 34 -258 34 -248 C30 -232 22 -220 18 -200 C16 -190 26 -178 32 -160 C34 -130 22 -80 14 -40 L12 0 L4 0 L2 -60 L0 -120 L-2 -60 L-4 0 L-12 0 L-14 -40 C-22 -80 -34 -130 -32 -160 C-26 -178 -16 -190 -18 -200 C-22 -220 -30 -232 -34 -248 C-34 -258 -22 -264 -8 -266 Z"/>
+    <ellipse cx="0" cy="-292" rx="15" ry="19" fill="#08040c"/>
+    <!-- arm on hip -->
+    <path fill="#08040c" d="M-32 -250 C-48 -230 -46 -204 -26 -190 L-22 -197 C-34 -208 -36 -228 -24 -246 Z"/>
+    <!-- arm raised, holding the whip -->
+    <path fill="#08040c" d="M30 -254 C48 -272 60 -300 66 -332 L59 -334 C52 -306 42 -282 26 -264 Z"/>
+    <!-- horns sweeping back -->
+    <path fill="#08040c" d="M-10 -302 C-28 -312 -42 -328 -38 -354 C-32 -334 -18 -324 -2 -312 Z"/>
+    <path fill="#08040c" d="M10 -302 C28 -312 42 -328 38 -354 C32 -334 18 -324 2 -312 Z"/>
+    <!-- rim light on the body -->
+    <path fill="none" stroke="#ff7fe0" stroke-width="1.8" opacity="0.85" d="M-34 -248 C-34 -258 -22 -264 -8 -266 M8 -266 C22 -264 34 -258 34 -248 M32 -160 C34 -130 22 -80 14 -40 M-32 -160 C-34 -130 -22 -80 -14 -40 M-15 -296 C-14 -306 -8 -311 0 -311 C8 -311 14 -306 15 -296 M-38 -354 C-42 -328 -28 -312 -10 -302 M38 -354 C42 -328 28 -312 10 -302"/>
+    <!-- the whip: Lash of Pain, glowing arc -->
+    <g fill="none" stroke-linecap="round">
+      <path stroke="#ff3fc8" stroke-width="9" opacity="0.45" filter="url(#blur3)" d="M64 -334 C120 -390 200 -340 168 -258 C146 -204 90 -196 70 -150 C60 -126 74 -104 96 -100"/>
+      <path stroke="#ffb8ee" stroke-width="2.2" d="M64 -334 C120 -390 200 -340 168 -258 C146 -204 90 -196 70 -150 C60 -126 74 -104 96 -100"/>
+    </g>
+    <circle cx="96" cy="-100" r="16" fill="url(#eyeglow)"/>
+    <circle cx="-6" cy="-292" r="11" fill="url(#eyeglow)"/>
+    <circle cx="6" cy="-292" r="11" fill="url(#eyeglow)"/>
+    <circle cx="-6" cy="-292" r="2.4" fill="#ffe6fa"/>
+    <circle cx="6" cy="-292" r="2.4" fill="#ffe6fa"/>
+  </g></g>
+
+  <!-- Crypt floor -->
+  <path fill="url(#floor)" d="M0 610 L1000 610 L1000 1000 L0 1000 Z" opacity="0.9"/>
+
+  <!-- Summoning circle on the floor -->
+  <g fill="none">
+    <ellipse cx="500" cy="668" rx="330" ry="62" stroke="#c45cff" stroke-width="10" opacity="0.5" filter="url(#blur8)"/>
+    <ellipse cx="500" cy="668" rx="330" ry="62" stroke="#e08aff" stroke-width="2.6"/>
+    <ellipse cx="500" cy="668" rx="290" ry="52" stroke="#c45cff" stroke-width="1.6" opacity="0.8"/>
+    <!-- pentagram, flattened to the floor -->
+    <path stroke="#d070ff" stroke-width="1.8" opacity="0.75" d="M500 616 L670 700 L395 646 L605 646 L330 700 Z"/>
+    <!-- runes between the rings -->
+    <g stroke="#e8a0ff" stroke-width="1.6" opacity="0.8">
+      <path d="M260 650 l6 -8 l6 8 M300 694 l0 -10 l8 5 M380 712 l6 -8 l2 8 M460 718 l0 -10 M470 718 l8 -10 M560 716 l6 -10 l6 10 M640 708 l0 -10 l8 10 M720 690 l6 -8 l6 8 M745 650 l0 -10 l-8 5 M690 630 l6 -8 M320 628 l-6 -8 l-4 8"/>
+    </g>
+  </g>
+
+  <!-- Drift smoke rolling off the circle, sinking the demons' feet -->
+  <g filter="url(#blur20)" fill="#9b4cd6">
+    <ellipse cx="500" cy="640" rx="380" ry="40" opacity="0.35"/>
+    <ellipse cx="330" cy="610" rx="200" ry="34" opacity="0.28"/>
+    <ellipse cx="680" cy="620" rx="220" ry="34" opacity="0.28"/>
+    <ellipse cx="500" cy="690" rx="560" ry="46" opacity="0.30"/>
+  </g>
+  <g fill="none" stroke="#c88bff" stroke-width="10" stroke-linecap="round" opacity="0.22" filter="url(#blur8)">
+    <path d="M200 690 C240 640 300 650 320 610 C340 580 300 560 330 540"/>
+    <path d="M800 690 C760 640 700 650 690 610 C680 580 720 560 690 530"/>
+  </g>
+
+  <!-- Candles round the circle -->
+  <g>
+    <g transform="translate(200 690)"><rect x="-5" y="-26" width="10" height="26" fill="#2a1a24"/><circle cx="0" cy="-34" r="16" fill="url(#flame)"/><path d="M0 -40 C3 -34 3 -30 0 -28 C-3 -30 -3 -34 0 -40 Z" fill="#ffe8c0"/></g>
+    <g transform="translate(800 690)"><rect x="-5" y="-30" width="10" height="30" fill="#2a1a24"/><circle cx="0" cy="-38" r="16" fill="url(#flame)"/><path d="M0 -44 C3 -38 3 -34 0 -32 C-3 -34 -3 -38 0 -44 Z" fill="#ffe8c0"/></g>
+    <g transform="translate(250 632) scale(0.8)"><rect x="-5" y="-22" width="10" height="22" fill="#2a1a24"/><circle cx="0" cy="-30" r="16" fill="url(#flame)"/><path d="M0 -36 C3 -30 3 -26 0 -24 C-3 -26 -3 -30 0 -36 Z" fill="#ffe8c0"/></g>
+    <g transform="translate(752 630) scale(0.8)"><rect x="-5" y="-26" width="10" height="26" fill="#2a1a24"/><circle cx="0" cy="-34" r="16" fill="url(#flame)"/><path d="M0 -40 C3 -34 3 -30 0 -28 C-3 -30 -3 -34 0 -40 Z" fill="#ffe8c0"/></g>
+  </g>
+
+  <!-- Crypt pillars framing -->
+  <g fill="#040207">
+    <path d="M0 1000 L0 0 L110 0 L110 60 L96 80 L96 900 L130 1000 Z"/>
+    <path d="M1000 1000 L1000 0 L890 0 L890 60 L904 80 L904 900 L870 1000 Z"/>
+    <path d="M110 60 L96 80 L96 92 L130 92 L130 60 Z M890 60 L904 80 L904 92 L870 92 L870 60 Z"/>
+  </g>
+  <!-- hanging chains -->
+  <g fill="none" stroke="#120a18" stroke-width="5" stroke-dasharray="8 4">
+    <path d="M150 0 L150 250"/><path d="M850 0 L850 210"/>
+  </g>
+
+  <!-- The party from behind -->
+  <!-- Voidwalker: stepping forward to take the lash -->
+  <g transform="translate(330 800) scale(1.15)">
+    <ellipse cx="0" cy="-10" rx="110" ry="120" fill="url(#voidglow)"/>
+    <ellipse cx="6" cy="112" rx="40" ry="7" fill="#000" opacity="0.5"/>
+    <path fill="url(#voidbody)" d="M-14 -78 C-6 -86 8 -86 14 -78 C20 -74 22 -66 20 -60
+      C44 -58 62 -46 64 -24 C66 -4 54 14 40 30 C30 44 24 62 24 78 C22 96 12 108 -2 112
+      C10 100 12 88 4 80 C-8 90 -18 100 -30 104 C-18 92 -14 78 -18 64 C-26 48 -46 26 -58 4
+      C-68 -18 -60 -46 -36 -56 C-28 -60 -22 -60 -20 -60 C-22 -66 -20 -74 -14 -78 Z"/>
+    <path fill="#160f2a" d="M60 -30 C76 -10 80 20 76 46 L62 48 C62 24 56 4 46 -8 Z"/>
+    <path fill="#160f2a" d="M-56 -30 C-72 -10 -78 20 -74 46 L-60 48 C-60 24 -54 4 -44 -8 Z"/>
+    <ellipse cx="70" cy="56" rx="12" ry="14" fill="#160f2a"/>
+    <ellipse cx="-68" cy="56" rx="12" ry="14" fill="#160f2a"/>
+    <path fill="#8a7a5a" d="M60 30 L80 28 L80 40 L60 42 Z"/>
+    <path fill="#8a7a5a" d="M-58 30 L-78 28 L-78 40 L-58 42 Z"/>
+    <path fill="none" stroke="#b08cff" stroke-width="2.4" stroke-linecap="round" opacity="0.9"
+      d="M-56 -40 C-46 -56 -30 -60 -20 -60 M20 -60 C40 -58 58 -48 62 -30 M-14 -78 C-6 -86 8 -86 14 -78"/>
+    <g fill="none" stroke="#7a5cff" stroke-width="1.6" stroke-linecap="round" opacity="0.6">
+      <path d="M-24 70 C-34 80 -40 92 -36 104"/><path d="M14 84 C22 96 20 106 12 114"/><path d="M-6 40 C-10 52 -6 64 0 70"/>
+    </g>
+  </g>
+
+  <!-- Peggy: tiny gnome from behind, blue hood up, green hair wisps at the sides, blue cape, red wand raised for the Binding -->
+  <g transform="translate(470 846) scale(1.25)">
+    <ellipse cx="0" cy="62" rx="34" ry="7" fill="#000" opacity="0.6"/>
+    <path fill="#06090a" d="M-20 60 L-18 30 C-26 18 -26 -4 -18 -14 C-10 -20 10 -20 18 -14 C26 -4 26 18 18 30 L20 60 L6 60 L4 36 L-4 36 L-6 60 Z"/>
+    <!-- blue cape over the back -->
+    <path fill="#16234f" d="M-17 -16 C-24 0 -26 24 -22 44 L-10 40 L0 46 L10 40 L22 44 C26 24 24 0 17 -16 Z"/>
+    <g fill="none" stroke="#0d1636" stroke-width="1.4"><path d="M-8 -10 L-12 40 M8 -10 L12 40"/></g>
+    <!-- green hair wisps poking out under the hood -->
+    <g fill="none" stroke="#3fbf4a" stroke-width="2.4" stroke-linecap="round">
+      <path d="M-18 -24 C-24 -20 -26 -14 -25 -8"/><path d="M-16 -20 C-20 -14 -20 -10 -18 -6"/>
+      <path d="M18 -24 C24 -20 26 -14 25 -8"/><path d="M16 -20 C20 -14 20 -10 18 -6"/>
+    </g>
+    <!-- the hood: rounded, with a soft point at the top -->
+    <path fill="#2b4296" d="M-21 -16 C-26 -30 -24 -46 -12 -54 C-6 -58 -2 -62 0 -66 C3 -62 8 -58 13 -54 C25 -46 26 -30 21 -16 C12 -20 -12 -20 -21 -16 Z"/>
+    <path fill="#4a68c8" d="M-14 -50 C-8 -56 -2 -60 0 -64 C3 -60 9 -56 14 -50 C6 -53 -6 -53 -14 -50 Z"/>
+    <g fill="none" stroke="#1a2a66" stroke-width="1.5" stroke-linecap="round">
+      <path d="M0 -60 C-2 -46 -4 -32 -6 -19"/><path d="M-10 -50 C-15 -40 -17 -30 -16 -20"/><path d="M10 -50 C15 -40 17 -30 16 -20"/>
+    </g>
+    <path fill="none" stroke="#ff7fe0" stroke-width="1.6" stroke-linecap="round" opacity="0.85" d="M-20 -36 C-18 -46 -10 -54 0 -64 C10 -54 18 -46 20 -36"/>
+    <!-- wand arm raised -->
+    <path stroke="#06090a" stroke-width="7" stroke-linecap="round" d="M18 -6 L40 -22"/>
+    <path stroke="#3a0d0d" stroke-width="4" stroke-linecap="round" d="M40 -22 L50 -42"/>
+    <circle cx="51" cy="-44" r="22" fill="url(#wandglow)"/>
+    <circle cx="51" cy="-44" r="3.5" fill="#ffd0c8"/>
+  </g>
+
+  <!-- Sora: tall Skyborne from behind, copper hair, green spiked pauldrons, bow lowered, watching -->
+  <g transform="translate(628 806) scale(1.2)">
+    <ellipse cx="0" cy="102" rx="34" ry="8" fill="#000" opacity="0.6"/>
+    <path fill="#06090a" d="M-16 100 L-12 40 C-22 20 -24 -10 -16 -30 C-8 -40 8 -40 16 -30 C24 -10 22 20 12 40 L16 100 L4 100 L2 52 L-2 52 L-4 100 Z"/>
+    <rect x="-5" y="-40" width="10" height="10" fill="#06090a"/>
+    <!-- arms hanging -->
+    <path fill="none" stroke="#06090a" stroke-width="7" stroke-linecap="round" d="M-16 -24 C-24 -4 -26 14 -26 30 M16 -24 C24 -4 26 14 24 32"/>
+    <!-- bow lowered in the left hand -->
+    <path fill="none" stroke="#06090a" stroke-width="5" d="M-30 -20 C-50 10 -50 50 -30 80"/>
+    <path stroke="#a5b8b4" stroke-width="1" d="M-30 -20 L-30 80" opacity="0.7"/>
+    <!-- green spiked pauldrons -->
+    <path fill="#4f8a1e" d="M-26 -30 C-26 -38 -18 -42 -10 -38 L-12 -30 C-16 -26 -22 -24 -26 -30 Z M-24 -36 L-32 -42 L-22 -40 Z"/>
+    <path fill="#4f8a1e" d="M26 -30 C26 -38 18 -42 10 -38 L12 -30 C16 -26 22 -24 26 -30 Z M24 -36 L32 -42 L22 -40 Z"/>
+    <path fill="none" stroke="#9be04a" stroke-width="1.3" d="M-24 -36 C-20 -40 -14 -40 -11 -38 M24 -36 C20 -40 14 -40 11 -38"/>
+    <!-- ears: long, nearly upright -->
+    <path fill="#06090a" d="M-10 -52 L-24 -92 L-6 -46 Z M10 -52 L24 -92 L6 -46 Z"/>
+    <path fill="none" stroke="#e0662e" stroke-width="1" opacity="0.6" d="M-11 -54 L-23 -88 M11 -54 L23 -88"/>
+    <g stroke="#c4562a" stroke-width="1.2" stroke-linecap="round">
+      <path d="M-12 -50 L-42 -55"/><path d="M12 -50 L42 -55"/>
+    </g>
+    <!-- back of head: short messy copper hair -->
+    <path fill="#a8401a" d="M-14 -46 C-17 -60 -8 -68 0 -68 C9 -68 17 -60 14 -46 C13 -40 9 -36 6 -37 L4 -41 L1 -36 L-2 -41 L-5 -36 L-8 -40 C-11 -40 -13 -42 -14 -46 Z"/>
+    <path fill="#e0662e" d="M-12 -58 C-9 -70 6 -72 12 -60 L8 -62 L9 -56 L4 -62 L2 -57 L-2 -63 L-5 -57 L-7 -62 Z"/>
+    <path fill="#f08a4a" d="M-3 -70 L-8 -76 L1 -70 L6 -77 L5 -68 Z"/>
+    <g fill="none" stroke="#6e2a10" stroke-width="1.1" stroke-linecap="round">
+      <path d="M0 -66 C-3 -58 -5 -50 -6 -42"/><path d="M3 -66 C5 -58 6 -50 6 -42"/><path d="M-6 -62 C-10 -56 -12 -50 -11 -44"/>
+    </g>
+    <path fill="none" stroke="#c4562a" stroke-width="1.6" stroke-linecap="round" d="M-12 -46 C-13 -38 -13 -32 -13 -26 M12 -46 C13 -38 13 -32 13 -26"/>
+    <path fill="none" stroke="#9fd0f0" stroke-width="1.6" stroke-linecap="round" d="M-13 -27 L-13 -19 M13 -27 L13 -19"/>
+  </g>
+
+  <!-- Leonty: crouched low, wary -->
+  <g transform="translate(750 890) scale(1.15)">
+    <ellipse cx="0" cy="26" rx="60" ry="7" fill="#000" opacity="0.6"/>
+    <path fill="#06090a" d="M-52 22 C-56 0 -40 -14 -10 -16 C10 -18 30 -20 40 -28 L46 -40 L50 -28 L58 -36 L58 -20 C64 -10 60 6 52 10 L50 24 L40 24 L38 12 L-20 12 L-24 24 L-36 24 L-38 12 C-44 16 -48 20 -52 22 Z"/>
+    <path fill="none" stroke="#06090a" stroke-width="6" stroke-linecap="round" d="M-50 10 C-70 0 -74 -20 -60 -30"/>
+    <path fill="none" stroke="#a8d8ff" stroke-width="2.8" d="M-52 20 C-56 0 -40 -14 -10 -16 C10 -18 30 -20 40 -28 L46 -40 L50 -28 L58 -36 L58 -20 M-60 -30 C-74 -20 -70 0 -50 10"/>
+    <circle cx="54" cy="-14" r="2.6" fill="#d8f0ff"/>
+  </g>
+
+  <!-- Low smoke in front of the party's feet -->
+  <g filter="url(#blur20)" fill="#8a4cc0">
+    <ellipse cx="500" cy="940" rx="520" ry="40" opacity="0.22"/>
+  </g>
+
+  <!-- Nameplates (WoW style): players blue, pets green -->
+  <g transform="translate(470 750)" font-family="Noto Serif" font-weight="bold" text-anchor="middle">
+    <text x="0" y="0" font-size="15" letter-spacing="0.5" fill="#6fb8ff" stroke="#000" stroke-width="3" stroke-linejoin="round" paint-order="stroke">Peggy Demonrod</text>
+    <rect x="-35.0" y="6" width="70" height="6" rx="1" fill="#000" stroke="#000" stroke-width="2"/>
+    <rect x="-35.0" y="6" width="70" height="6" rx="1" fill="#3bc43b"/>
+  </g>
+  <g transform="translate(628 676)" font-family="Noto Serif" font-weight="bold" text-anchor="middle">
+    <text x="0" y="0" font-size="15" letter-spacing="0.5" fill="#6fb8ff" stroke="#000" stroke-width="3" stroke-linejoin="round" paint-order="stroke">Sora Mortis</text>
+    <rect x="-35.0" y="6" width="70" height="6" rx="1" fill="#000" stroke="#000" stroke-width="2"/>
+    <rect x="-35.0" y="6" width="70" height="6" rx="1" fill="#3bc43b"/>
+  </g>
+  <g transform="translate(760 824)" font-family="Noto Serif" font-weight="bold" text-anchor="middle">
+    <text x="0" y="0" font-size="15" letter-spacing="0.5" fill="#7fe07f" stroke="#000" stroke-width="3" stroke-linejoin="round" paint-order="stroke">Leonty</text>
+    <rect x="-25.0" y="6" width="50" height="6" rx="1" fill="#000" stroke="#000" stroke-width="2"/>
+    <rect x="-25.0" y="6" width="50" height="6" rx="1" fill="#3bc43b"/>
+  </g>
+
+  <!-- Grain + vignette -->
+  <rect width="1000" height="1000" filter="url(#grain)"/>
+  <rect width="1000" height="1000" fill="url(#vignette)"/>
+
+  <!-- Series frame + type -->
+  <rect x="28" y="28" width="944" height="944" fill="none" stroke="#d8c48a" stroke-opacity="0.55" stroke-width="2"/>
+  <text x="500" y="84" text-anchor="middle" font-family="Noto Serif" font-size="18" letter-spacing="7" fill="#d8c48a" fill-opacity="0.85">WOW FOREVER · CHAPTER VIII</text>
+  <text x="500" y="152" text-anchor="middle" font-family="Noto Serif" font-weight="bold" font-size="58" letter-spacing="4" fill="#efe6c8">PATH TO</text>
+  <text x="500" y="208" text-anchor="middle" font-family="Noto Serif" font-weight="bold" font-size="40" letter-spacing="9" fill="#efe6c8">SUBMISSIVE</text>
+  <path d="M440 226 L560 226" stroke="#ff4fd8" stroke-width="2" opacity="0.8"/>
+</svg>
