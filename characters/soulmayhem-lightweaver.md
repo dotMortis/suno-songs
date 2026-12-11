@@ -26,6 +26,7 @@ Later unlocks: Flash of Light (20), Consecration (20), Divine Shield (34), Bless
 
 ## Lyric hooks
 
+- Use the last name **Lightweaver** now and then (user, Dec 2026): best when someone else addresses her (a quest giver, a demon, a villain). Used so far: song 04.
 - "heals before the blow"
 - "Holy Light already landing while the blade is in the air"
 - bottomless mana, "spams it like she doesn't care"

@@ -39,6 +39,7 @@ Later unlocks: Aspect of the Cheetah (20), Freezing Trap (20), Feign Death (30),
 
 ## Lyric hooks
 
+- Use the last name **Mortis** now and then (user, Dec 2026): best when someone else addresses her (a quest giver, a demon, a villain). Used so far: song 04, song 08.
 - "knows the swing before it's swung, knows the trap before it's laid"
 - born above the clouds, fighting under the earth
 - feathers in her braid, riding Leonty through the shade

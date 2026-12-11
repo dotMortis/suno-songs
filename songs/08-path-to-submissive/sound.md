@@ -104,6 +104,25 @@ electro swing, accordion, big band, distorted vocals, lo-fi
 
 ---
 
+## Option D: Dark drift phonk (chosen after A sounded boring)
+
+Added Dec 2026 after round 2: option A came out too sparse and flat. Phonk keeps the dark, sleazy mood but drives hard: a cowbell melody, heavy 808 bass and a drift bass under cold rap; the ritual drops into a slow, sultry half-time. Close to the "lit" energy of song 04. Reference tracks (descriptors only, links not checked): Kordhell "Murder In My Mind", DVRST "Close Eyes", INTERWORLD "Metamorphosis".
+
+- Tempo: 128–140 BPM; ritual in half-time.
+- Risk: phonk likes distorted, lo-fi, chopped **male** Memphis vocal samples. Exclude `male vocals, distorted vocals, lo-fi`; Vocal Gender **Female**.
+
+**Styles**
+```
+Dark drift phonk, 130 BPM: hard, driving road-trip verses, then a beat switch into a slow, sultry half-time ritual. One female lead throughout: cold, clipped, aggressive rap; hushed whisper and soft half-whispered rap over a lone cowbell; breathy, seductive in the ritual. Cowbell melody and heavy 808 bass drive the verses, a drift bass pushes the hooks, a dark choir pad carries the ritual. Lead vocal dry and upfront, clean polished mix.
+```
+
+**Exclude Styles**
+```
+male vocals, EDM drop, heavy autotune, distorted vocals, lo-fi
+```
+
+---
+
 ## Recommendation
 
 **Option A (dark minimal trap-pop)**: it carries both halves natively (deadpan whisper comedy, then the famous beat switch into dark and sultry), it is Suno's strongest home genre, and it is the furthest from electro swing. Pick **B** if the user wants the road trip to be the funniest part; pick **C** if the ritual's seduction matters most.

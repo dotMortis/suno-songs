@@ -15,7 +15,7 @@ Folder numbers under `songs/` match this story order.
 | 5 | Deadmines, part 3: the way out | [Three Against the Light (DM Part 3)](https://suno.com/song/4b83ba00-0d62-4a9d-8d50-333ea546180c) | 19 | ✅ done | `songs/05-three-against-the-light/` |
 | 6 | Hunted in Duskwood | [Hunted Down the Raven Road](https://suno.com/song/21c6a7cf-d421-4d0e-8736-b64fac531ce5) | 19 → 20 | ✅ done | `songs/06-hunted-in-duskwood/` |
 | 7 | Peggy's birthday | [Happy Birthday, Peggy](https://suno.com/song/1ac22bdb-2c31-4bc9-bcf4-e2d9f3bea78b) | 20 | ✅ done | `songs/07-she-wont-smile/` |
-| 8 | Path to Submissive | – | 20 | 📝 planned | `songs/08-path-to-submissive/` |
+| 8 | Path to Submissive | [Path to Submissive](https://suno.com/song/4f4b22b9-6e2e-494f-a82b-3b5576bcd20e) | 20 | ✅ done | `songs/08-path-to-submissive/` |
 
 ---
 
@@ -115,7 +115,9 @@ Sora throws Peggy a birthday party in the Stonefire Tavern: Thunder Ale for ever
 
 ---
 
-## 8. Path to Submissive *(planned)*
+## 8. Path to Submissive
+
+**Song:** [Path to Submissive](https://suno.com/song/4f4b22b9-6e2e-494f-a82b-3b5576bcd20e) · aggressive dark drift phonk, 136 BPM, with a half-time ritual · level 20
 
 **Content:** the Alliance warlock Succubus + Incubus quests (Devourer of Souls, Heartswood, What Is Love?, The Binding): Stormwind → boat chaos → Auberdine → Ashenvale → the Barrens (Takar the Seer) → Ratchet + Azshara → Astranaar → Stormwind · **Level:** Peggy 20, Sora 20 (Soulmayhem absent) · **Folder:** `songs/08-path-to-submissive/` · **Mood:** funny road-trip chaos → dark, seductive, triumphant ritual · **POV:** the party (Peggy and Sora); the Succubus and Incubus get a voice in the ritual · **Language:** English
 
@@ -128,6 +130,7 @@ Sora throws Peggy a birthday party in the Stonefire Tavern: Thunder Ale for ever
 - The tree: the Heartswood at the Ruins of Ordil'Aran, where the lovers Anathera and Latherion fell together in the War of the Ancients; a tree of undying love used as demon bait. Dark Strand cultists guard it.
 - The statue (user-confirmed): the Wooden Figurine north of Maestra's Post: a torch from the campfire, the archaeologists' cart in flames, upstairs while they put it out. "The incubus will be drawn to it like a fly to honey."
 - Back to Stormwind, the crypt, the purple circle: The Binding, twice. Peggy beats each demon into submission ("...your will remains unbroken"), and the Succubus and the Incubus are hers.
+- That night the two demons keep Peggy and Sora awake until four a.m. "Sleep is for people without demons."
 
 **Spotlight** (equal, teamwork: both are equally lost)
 - Peggy: the arsonist: she lights the cart and steals the figurine while the diggers panic, Rain of Fire on the cultists at the Heartswood, and she wins both Bindings alone on the circle. Have you SEEN him? Yes. Now she has.
@@ -137,7 +140,7 @@ Sora throws Peggy a birthday party in the Stonefire Tavern: Thunder Ale for ever
 
 **Area flavour:** Takar lives alone among the Horde, and Gakin wishes he'd "move back to civilization"; Gakin: "Sometimes I wonder if Surena was not a succubus in disguise..."; Forever's new Stormwind ↔ Auberdine boat and the Menethil boat that stops at Southshore first; Ratchet, the Steamwheedle goblins' neutral haven with its gallows; Talrendis Point, "the last (and only) defense of the Alliance at Ashenvale's doorstep". At level 20 the new demon only knows Lash of Pain (Seduction comes at 26), so the whip, not the charm.
 
-**Sound:** A, dark minimal trap-pop with a beat switch into a slow sultry ritual, 104 BPM (see `sound.md`).
+**Sound:** D, aggressive dark drift phonk, 136 BPM, with a beat switch into a slow, sultry half-time ritual (see `sound.md`). Option A (minimal trap-pop) was tried first and sounded boring.
 
 **Open:** none
 

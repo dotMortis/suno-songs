@@ -32,7 +32,7 @@ Then build the **section map**, a table with one row per section: section, who l
 - **Every verse adds a new fact or consequence**, usually one boss or beat per verse. A verse that retells the last one sounds like it.
 - **Occasion songs** (a birthday, a celebration) are party songs first, not run stories: a big sing-along chorus with gang vocals and ad-libs, bright party rap for Sora instead of whispers, and the mood carried by every character by the end. End on a character's punchline, never on a cute `*sound effect*` (song 07 feedback).
 - **Length budget:** under ~3:30, so about 2–4 short verses, one 4-line chorus repeated word for word, one bridge or breakdown. If the beats don't fit, merge beats into one verse, or plan part one plus an Extend (`reference/suno.md`, "Song length"), and say so.
-- A singing villain gets one short section with a male voice described by mood ("deep, slow, menacing"), and Vocal Gender stays unset.
+- A singing villain gets one short section with a male voice described by mood ("deep, slow, menacing"), and Vocal Gender stays unset. With Vocal Gender unset, **every** section header must name the gender (`female aggressive cold rap`, `soft whispered female vocals`, `male voice only, deep, slow`), and Styles says which sections are male ("one female lead sings every section but the Bridge"). Otherwise Suno picks a male voice for the female rap too (song 08 round 1). Even with every header gendered, song 08 round 2 still mixed the voices up; if that happens, set Vocal Gender **Female**, add `male vocals` to Exclude, and let the male character appear only as a `*sound effect*` or be quoted by a female voice.
 
 Done when: every row has a lead, a delivery, an arrangement cue and planned words; every present character has a verse, a decisive moment, a chorus line and at least two-thirds of the leader's planned airtime; the map fits the length budget.
 
@@ -60,8 +60,9 @@ Run every check and fix before showing anything:
 4. **Headers:** each one has a delivery and an arrangement cue, 2–4 short cues, nothing that could be sung. Words like "distorted", "gravelly", "raspy", "lo-fi" stay away from vocal cues.
 5. **Facts:** every ability fits the level; every yell matches `research.md`.
 6. **Proofread** for typos: the user pastes as-is.
+7. **No repeats across songs** (user, Dec 2026): no line and no 3-word phrase may come from an earlier song's lyrics. Compare against every `songs/*/song.md` lyrics block (a 3-word n-gram check); ability and place names alone don't count, but rephrase the line around them. Also avoid recurring **formulas**, even in new words: a self-introduction ("I'm Sora"), the Skyborne "look up" motif, the "Leonty + verb" line (leads, pounces, prowls), any image or call-out already used in two songs. Grep the earlier lyrics for each character's name and her pet's name and read those lines.
 
-Done when: all six pass.
+Done when: all seven pass.
 
 ## 5. Styles and settings
 
