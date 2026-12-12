@@ -16,6 +16,7 @@ Folder numbers under `songs/` match this story order.
 | 6 | Hunted in Duskwood | [Hunted Down the Raven Road](https://suno.com/song/21c6a7cf-d421-4d0e-8736-b64fac531ce5) | 19 → 20 | ✅ done | `songs/06-hunted-in-duskwood/` |
 | 7 | Peggy's birthday | [Happy Birthday, Peggy](https://suno.com/song/1ac22bdb-2c31-4bc9-bcf4-e2d9f3bea78b) | 20 | ✅ done | `songs/07-she-wont-smile/` |
 | 8 | Path to Submissive | [Path to Submissive](https://suno.com/song/4f4b22b9-6e2e-494f-a82b-3b5576bcd20e) | 20 | ✅ done | `songs/08-path-to-submissive/` |
+| 9 | Number Too Low | – | 20 → 23 | 📝 planned | `songs/09-number-too-low/` |
 
 ---
 
@@ -143,6 +144,33 @@ Sora throws Peggy a birthday party in the Stonefire Tavern: Thunder Ale for ever
 **Sound:** D, aggressive dark drift phonk, 136 BPM, with a beat switch into a slow, sultry half-time ritual (see `sound.md`). Option A (minimal trap-pop) was tried first and sounded boring.
 
 **Open:** none
+
+---
+
+## 9. Number Too Low *(planned)*
+
+**Content:** Duskwood (every quest up to level 25 + the Forever "Lost" ghosts of the Valor family) → Redridge Mountains, the west side of Lake Everstill up to Render's Rock, with the Missing In Action escort · **Level:** Peggy 20 → 23, Sora 20 → 23 (Soulmayhem absent) · **Folder:** `songs/09-number-too-low/` · **Mood:** haunted Duskwood ghost story → defiant, self-mocking "still too low" → brighter, warmer Redridge → murloc cliffhanger · **POV:** the party (Peggy and Sora) · **Language:** English
+
+**Story**
+- Back to Duskwood, as promised at the end of chapter 6 ("we'll be back"). But on safe paths only: no Stitches, no Raven Hill road at night, no glory.
+- The quests up to 25 at Darkshire: Night Watch, Eight-Legged Menaces, Wolves at Our Heels, Abercrombie's errands (Zombie Juice, Ghost Hair Thread from Blind Mary), and the Forever letter "Remember That I Love You" for a boy who stopped speaking.
+- The Lost Souls: Sirra Von'Indi's "The Valor Family", the tome at Raven Hill, then the Valor ghosts drifting through the fog: the Lost Knight (Grant's Shield), the Lost Defender (Silvia's Sword), the Lost Stalker (Ira's Dagger). Three of four.
+- The bow they never found: Merrick, the youngest, a Lost Watcher who "always wanted to prove himself", still patrolling down among the Splinter Fist ogres by Vul'Gol, exactly the place a safe-paths party never goes. Peggy's new Eye of Kilrogg searches the fog and sees nothing.
+- Level 22, and every quest left in Darkshire says 25+. The number is too low. Second retreat from Duskwood: "we'll be back" again, gritted teeth this time.
+- Gryphon to Lakeshire: sunlight, red cliffs, the blue lake, the half-built Everstill Bridge ("This bridge isn't going to build itself!"). Redridge Brutes and Shadowhide gnolls in the hills, Blackrock orcs at Render's Camp.
+- Missing In Action: Corporal Keeshan, chained at the back of the Blackrock cave at Render's Rock. For once they have a real tank. The long walk to Lakeshire, his rests on the road, the Blackrock Tracker charging in, nets from the Outrunners, "So close to blessed Lakeshire...!" and "reporting for duty!"
+- Level 23. Dockmaster Baren on the docks points at the lake: "maybe you can get them off the murlocs!" (cliffhanger for chapter 10).
+
+**Spotlight** (equal)
+- Peggy: Rain of Fire on the gnoll packs and the Blackrock camps; Eye of Kilrogg scouts the fog for the bow ghost and finds nothing; her Succubus can only whip (Seduction at 26), so even her demon's number is too low. Her hate for the 25+ quest markers is the chorus.
+- Sora: she picks every safe path through Duskwood (the reason Stitches never finds them). On the escort she sees the Blackrock Tracker before Keeshan calls it, and Freezing Trap locks it; Leonty pounces on the Outrunners. Cheetah carries them between zones.
+- Soulmayhem: absent, not mentioned.
+
+**Area flavour:** Sirra on Merrick: "Poor boy always wanted to prove himself"; Lakeshire, like Darkshire, begged Stormwind for troops and got adventurers instead; Everstill Bridge, whose iron was melted "to make bullets, swords and armor"; Keeshan, veteran of three wars, wearing his dead wife Jade's pendant; Morganth, a warlock in a tower pulling the gnolls' strings, Peggy's dark mirror (out of reach this time); Lieutenant Fangore's wanted poster (26 elite), read and walked past: number too low again.
+
+**Sound:** A, atmospheric liquid drum and bass, 172 BPM: foggy beatless intro, whispered breakdowns, bright euphoric Redridge second half (see `sound.md`).
+
+**Open:** was the escort Missing In Action (Keeshan) or something else, e.g. pulling Bellygrub the boar into Lakeshire?
 
 ---
 
