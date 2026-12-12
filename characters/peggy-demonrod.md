@@ -8,7 +8,7 @@
 | Level | 20 (as of song 07, Dec 2026) |
 | Look | Tiny, permanently scowling; green twin pigtails with blue ties (since song 08 hidden under a blue hood, green wisps at the sides), green eyes, freckles; red crop top, silver-blue shoulder pads, blue trousers, blue cape; glowing red wand (armory, 11 Dec 2026) |
 | Armory | https://worldofwarcraft.blizzard.com/en-us/forever/eu/armory/character/peggy-demonrod |
-| Pets | Imp (fire, buffs), Voidwalker (tank), Succubus and Incubus (since song 08; at 20 only Lash of Pain, Seduction at 26) |
+| Pets | Imp (fire, buffs), Voidwalker (tank), Succubus and Incubus (since song 08; at 20 only Lash of Pain, Seduction at 26). **She plays with the Incubus**, not the Succubus (user, song 09) |
 | Delivery | **Aggressive and cold.** Spat-out rap, clipped, contemptuous, menacing; short punchy lines, hyphen flow, no held notes. ALL CAPS for her hate. Tag: `[Verse: aggressive cold rap, spat-out, menacing]` |
 
 ## Personality
@@ -32,4 +32,5 @@ Unlocks later, for future songs: Succubus (20), Rain of Fire (20), Felhunter (30
 - "hates every heartbeat she can touch"
 - "every life is a debt she'll collect"
 - small body, enormous hatred
+- she hates dubstep (user, song 09): no dubstep or dubstep-like sound in any song
 - the Voidwalker as her only friend (who she still doesn't like)

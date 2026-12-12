@@ -87,6 +87,7 @@ First cut about a third of the syllables or split lines at breath points. Then c
 - Heavy distorted guitars get the worst reviews on v6; no prompt fix is known. Only v6-wild is suggested as a workaround.
 - A vocal buried from bar 1 is a prompt/arrangement problem; Max Mode and Remaster won't fix it. Stems plus EQ is the real fix (instrumental −2–3 dB at 250–350 Hz, vocal +1.5–3 dB at 2–5 kHz).
 - *Untested:* `Broadway musical clarity` in Styles for diction.
+- **The user dislikes the distorted hardcore kick/bass** (song 09, round 4): `hardstyle kicks`, `hardcore kick drops`, `artcore` put it all over the song and also made the vocal sound distorted. `orchestral` / `cinematic` / `epic` with a sung lead pulled the voice toward **musical-theatre** singing, which the user didn't want. So don't try `Broadway musical clarity` either.
 
 ## More Options (v6 UI)
 
